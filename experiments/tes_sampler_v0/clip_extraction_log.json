@@ -1,0 +1,43 @@
+{
+  "videos": {
+    "D01_20260913072532": {
+      "decode": 87.78809079922212,
+      "preprocess": 12.502648700014106,
+      "image_inference": 2.0657476999767823,
+      "decoded_frames": 14972,
+      "decode_errors": [],
+      "wall_s": 104.67203990000417,
+      "frames": 360,
+      "cache_bytes": 662416,
+      "max_pts_error_s": 0.06400000000002137,
+      "peak_rss_bytes": 2040274944
+    }
+  },
+  "sessions": [
+    {
+      "device": "cuda",
+      "model": "OpenAI CLIP ViT-B/32",
+      "weight_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "source": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+      "preprocess": "Compose(\n    Resize(size=224, interpolation=bicubic, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    <function _convert_image_to_rgb>\n    ToTensor()\n    Normalize(mean=(0.48145466, 0.4578275, 0.40821073), std=(0.26862954, 0.26130258, 0.27577711))\n)",
+      "torch": "2.8.0+cu128",
+      "clip_package": "1.0",
+      "pyav": "17.1.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "ram_bytes": 16868564992,
+      "initialization_s": 1.9693440999981249,
+      "text_encoding_s": 0.4154555999994045,
+      "free_before": 23059509248,
+      "cached": [],
+      "extracted": [
+        "D01_20260913072532"
+      ],
+      "total_s": 107.4744614000083,
+      "free_after": 19759009792,
+      "peak_rss_bytes": 2040274944,
+      "gpu_peak_allocated_bytes": 402995200
+    }
+  ]
+}

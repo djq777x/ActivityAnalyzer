@@ -1,0 +1,9 @@
+{
+ "running": "Sheep running",
+ "walking": "Sheep walking",
+ "eating": "Sheep eating at a feeding trough",
+ "resting": "Sheep resting or lying down",
+ "mounting": "One sheep mounting another sheep",
+ "following": "One sheep following another sheep",
+ "mounting_acceptance": "One sheep standing still while another sheep mounts it"
+}
