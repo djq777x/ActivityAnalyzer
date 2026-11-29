@@ -1,0 +1,9 @@
+{
+ "seeds":[42,123,2026],"epochs":45,"lr":0.006,"weight_decay":0.001,"eta":0.35,"gamma":0.3,"rank_pairs_per_group":24,
+ "gate_width":8,"threshold":0.5,"lambda":0.22,"mu":0.12,"budgets":[0.05,0.1,0.2,0.4],
+ "fallback":"Uniform if fewer than two distinct confirmed training events of the class or no eligible negative window",
+ "uncertain":"Remove negative task-windows intersecting uncertain from fitting and classification evaluation; explicit confirmed positives remain valid. Sampling evaluation uses the original protocol.",
+ "training":"CPU single-thread full-batch AdamW fixed epochs; no outer-fold tuning, no early stopping. Main models use plain BCE plus ranking and auxiliary sigmoid coverage MSE; L1 is logistic BCE only.",
+ "text":"six-dimensional fixed Gaussian projection of unit text vectors, seed 1729; no PCA or supervised fitting",
+ "protocol":"offline, per video/query budget; greedy ties earlier; bins 60s, neighborhood +/-15s; combo uniform half first then score fill. No camera/time ID as model feature."
+}

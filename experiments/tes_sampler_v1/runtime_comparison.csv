@@ -1,0 +1,10 @@
+stage,seconds
+cached_feature_build,4.00983
+grouped_fits,56.856351
+OOF_inference,0.1642737
+policy_selection,0.8113162
+full_CV_wall_including_build,62.890526
+evaluation_wall_including_selection,3.8985195
+prior_motion_full_pipeline,3200.8601
+prior_CLIP_extraction_sessions,714.10043
+from_archived_raw_pipeline_plus_V1,3981.7496

@@ -1,0 +1,11 @@
+{
+  "feature_s": 4.00983000000997,
+  "wall_s": 62.8905259000021,
+  "peak_rss": 676233216,
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch": "2.8.0+cu128",
+  "device": "CPU",
+  "threads": 1,
+  "epochs": 45,
+  "free_bytes": 21523415040
+}
