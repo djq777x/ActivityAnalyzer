@@ -1,0 +1,9 @@
+{
+  "source_previously_used_for_training": true,
+  "research_scope": "2026年6月单机位原始录像；已用于RT-DETR和RA-TMFNet训练；仅作原型验证及探索性基线",
+  "export_clips": true,
+  "export_mode": "copy",
+  "export_preview": false,
+  "export_preset": "ultrafast",
+  "disk_note": "E盘初始剩余3.37GiB；原码流复制不降画质，关键帧额外上下文单独记录"
+}

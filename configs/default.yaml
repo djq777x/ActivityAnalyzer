@@ -1,0 +1,42 @@
+video_root: E:\djq\JIANKONG
+observation_fps: 5.0
+width: 640
+height: 360
+window_seconds: 5.0
+grid_rows: 8
+grid_cols: 8
+topk: 3
+motion_threshold: 15
+gaussian_kernel: 5
+budgets:
+- 0.05
+- 0.1
+- 0.2
+- 0.4
+seed: 42
+roi: null
+methods:
+- global
+- local
+- flow
+- fusion
+q_low: 0.3
+q_high: 0.75
+normalization_quantiles:
+- 0.05
+- 0.95
+fusion_global_weight: 0.5
+fusion_local_weight: 0.5
+review_count: 20
+random_review_count: 20
+context_seconds: 3.0
+export_clips: true
+clip_crf: 0
+clip_preset: ultrafast
+min_window_coverage: 0.8
+max_sample_gap_factor: 1.6
+interference_threshold: 0.2
+cv_threads: 2
+decode_threads: 4
+source_previously_used_for_training: null
+research_scope: Exploratory prototype; not an independent final thesis test

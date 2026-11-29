@@ -1,0 +1,213 @@
+{
+  "status": "all_requested_real_runs_validated",
+  "runs": {
+    "60秒": "E:\\djq\\ActivityAnalyzer\\outputs\\real60\\20261128_212645_d7abca62",
+    "10分钟": "E:\\djq\\ActivityAnalyzer\\outputs\\real600\\20261128_212752_3bfd3e3b",
+    "完整录像": "E:\\djq\\ActivityAnalyzer\\outputs\\full\\20261128_213342_fd726f88"
+  },
+  "summary": [
+    {
+      "实验": "60秒",
+      "视频秒数": 60.0,
+      "有效窗口": 12,
+      "总窗口": 12,
+      "解码帧": 1497,
+      "采样帧": 300,
+      "帧对": 299,
+      "流水线耗时秒": 29.956618800002616,
+      "热力图核验秒": 5.468804000003729,
+      "峰值内存MiB": 155.4453125,
+      "B类窗口": 0,
+      "审核记录": 19
+    },
+    {
+      "实验": "10分钟",
+      "视频秒数": 600.0,
+      "有效窗口": 120,
+      "总窗口": 120,
+      "解码帧": 14971,
+      "采样帧": 3000,
+      "帧对": 2999,
+      "流水线耗时秒": 271.8489176000003,
+      "热力图核验秒": 26.19586220000201,
+      "峰值内存MiB": 165.7578125,
+      "B类窗口": 0,
+      "审核记录": 63
+    },
+    {
+      "实验": "完整录像",
+      "视频秒数": 2779.057,
+      "有效窗口": 556,
+      "总窗口": 556,
+      "解码帧": 69401,
+      "采样帧": 13896,
+      "帧对": 13895,
+      "流水线耗时秒": 1215.6097979000042,
+      "热力图核验秒": 39.13915689999703,
+      "峰值内存MiB": 170.69140625,
+      "B类窗口": 0,
+      "审核记录": 83
+    }
+  ],
+  "runtime": [
+    {
+      "实验": "60秒",
+      "decode": 10.46626380001544,
+      "preprocess": 0.08286779999616556,
+      "global_difference": 2.744234400022833,
+      "local_grid": 0.5652586001160671,
+      "optical_flow": 11.462061500023992,
+      "normalization_fusion": 0.011860999999043997,
+      "candidate_selection": 0.07261280000238912,
+      "clip_export": 3.881945799999812,
+      "visualization": 0.2328408000030322
+    },
+    {
+      "实验": "10分钟",
+      "decode": 105.42180790019484,
+      "preprocess": 0.7200565998064121,
+      "global_difference": 25.529930600176158,
+      "local_grid": 5.52116580013535,
+      "optical_flow": 113.9187527002432,
+      "normalization_fusion": 0.012175500000012107,
+      "candidate_selection": 0.2094537000011769,
+      "clip_export": 16.443201499998395,
+      "visualization": 0.2476581000009901
+    },
+    {
+      "实验": "完整录像",
+      "decode": 499.88796950052347,
+      "preprocess": 3.2048922998510534,
+      "global_difference": 117.31822399986413,
+      "local_grid": 25.25865339984739,
+      "optical_flow": 527.9653669995023,
+      "normalization_fusion": 0.014186899999913294,
+      "candidate_selection": 0.7248219999964931,
+      "clip_export": 23.561257500005013,
+      "visualization": 0.26047269999980927
+    }
+  ],
+  "clip_statistics": [
+    {
+      "实验": "60秒",
+      "审核引用条数": 19,
+      "唯一片段数": 12,
+      "引用时长之和秒": 247.34299999999996,
+      "唯一文件时长之和秒": 157.575,
+      "源时间轴合并导出覆盖秒": 63.005000000001615
+    },
+    {
+      "实验": "10分钟",
+      "审核引用条数": 63,
+      "唯一片段数": 55,
+      "引用时长之和秒": 833.0020000000005,
+      "唯一文件时长之和秒": 728.5520000000002,
+      "源时间轴合并导出覆盖秒": 464.5640000000026
+    },
+    {
+      "实验": "完整录像",
+      "审核引用条数": 83,
+      "唯一片段数": 81,
+      "引用时长之和秒": 1063.9040000000002,
+      "唯一文件时长之和秒": 1036.101,
+      "源时间轴合并导出覆盖秒": 775.5930000000039
+    }
+  ],
+  "exploratory_analysis": {
+    "60秒": {
+      "score_correlations": {
+        "global_score": {
+          "global_score": 1.0,
+          "local_topk": 0.9896720577972656,
+          "flow_mean": 0.9274712531494801
+        },
+        "local_topk": {
+          "global_score": 0.9896720577972656,
+          "local_topk": 1.0,
+          "flow_mean": 0.8969721433464122
+        },
+        "flow_mean": {
+          "global_score": 0.9274712531494801,
+          "local_topk": 0.8969721433464122,
+          "flow_mean": 1.0
+        }
+      },
+      "top3_mean_grid_concentration_median": 0.764174868058937,
+      "local_topk_to_global_ratio_median": 19.54674067831229,
+      "B_window_count": 0,
+      "review_category_counts": {
+        "A": 3,
+        "B": 0,
+        "C": 0,
+        "D": 4,
+        "E": 0,
+        "RANDOM": 12
+      }
+    },
+    "10分钟": {
+      "score_correlations": {
+        "global_score": {
+          "global_score": 1.0,
+          "local_topk": 0.9951039307422817,
+          "flow_mean": 0.9896412471668677
+        },
+        "local_topk": {
+          "global_score": 0.9951039307422817,
+          "local_topk": 1.0,
+          "flow_mean": 0.9885609685265654
+        },
+        "flow_mean": {
+          "global_score": 0.9896412471668677,
+          "local_topk": 0.9885609685265654,
+          "flow_mean": 1.0
+        }
+      },
+      "top3_mean_grid_concentration_median": 0.7379317123997753,
+      "local_topk_to_global_ratio_median": 18.503588244394237,
+      "B_window_count": 0,
+      "review_category_counts": {
+        "A": 20,
+        "B": 0,
+        "C": 1,
+        "D": 20,
+        "E": 2,
+        "RANDOM": 20
+      }
+    },
+    "完整录像": {
+      "score_correlations": {
+        "global_score": {
+          "global_score": 1.0,
+          "local_topk": 0.9747344298679532,
+          "flow_mean": 0.9746862013983014
+        },
+        "local_topk": {
+          "global_score": 0.9747344298679532,
+          "local_topk": 1.0,
+          "flow_mean": 0.9587181616598235
+        },
+        "flow_mean": {
+          "global_score": 0.9746862013983014,
+          "local_topk": 0.9587181616598235,
+          "flow_mean": 1.0
+        }
+      },
+      "top3_mean_grid_concentration_median": 0.6771468010313055,
+      "local_topk_to_global_ratio_median": 16.997219770134627,
+      "B_window_count": 0,
+      "review_category_counts": {
+        "A": 20,
+        "B": 0,
+        "C": 7,
+        "D": 20,
+        "E": 16,
+        "RANDOM": 20
+      }
+    }
+  },
+  "tests": {
+    "passed": 27,
+    "subtests_passed": 5
+  },
+  "report": "E:\\djq\\ActivityAnalyzer\\STAGE_REPORT.md"
+}

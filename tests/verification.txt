@@ -1,0 +1,3 @@
+2026-11-28: 27 passed, 5 subtests passed in 21.59 seconds.
+Additional real-source MPEG-PS seek check passed: start299.8/end300.4 -> [299.827,300.027,300.227].
+60s output independent validation passed; 600s output independent validation passed.
