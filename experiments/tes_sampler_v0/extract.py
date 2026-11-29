@@ -24,6 +24,9 @@ def frames(path,targets,model,prep,device):
     index=0; actual=[]; features=[]; batch=[]; errors=[]; decoded=0
     timing=dict(decode=0.,preprocess=0.,image_inference=0.)
     def flush():
+        available=shutil.disk_usage(HERE).free
+        timing['min_free_bytes']=min(timing.get('min_free_bytes',available),available)
+        if available<10.25*2**30:raise RuntimeError('Disk reserve reached')
         start=time.perf_counter()
         arr=model.encode_image(torch.stack(batch).to(device)).float()
         features.extend(torch.nn.functional.normalize(arr,dim=1).cpu().numpy())
@@ -124,3 +127,4 @@ if __name__=='__main__':
     for k in ('weights','results','annotations','cache'):p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--clip-site',type=Path);p.add_argument('--video-root',type=Path);p.add_argument('--pilot',action='store_true')
     main(p.parse_args())
+

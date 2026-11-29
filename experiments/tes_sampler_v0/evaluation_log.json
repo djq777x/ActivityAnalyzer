@@ -1,0 +1,8 @@
+{
+  "decision_all_s": 1.5081025997933466,
+  "decision_ours_s": 0.22367280001344625,
+  "elapsed_s": 5.144087000007858,
+  "peak_rss_bytes": 134975488,
+  "baseline_rows_checked": 119,
+  "reference_source": "event_evaluation_7/event_recall_by_class.csv"
+}

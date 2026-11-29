@@ -11,6 +11,84 @@
       "cache_bytes": 662416,
       "max_pts_error_s": 0.06400000000002137,
       "peak_rss_bytes": 2040274944
+    },
+    "D02_20260914080031": {
+      "decode": 83.06134009959351,
+      "preprocess": 12.022498999838717,
+      "image_inference": 1.9193700999603607,
+      "min_free_bytes": 19768635392,
+      "decoded_frames": 14973,
+      "decode_errors": [],
+      "wall_s": 100.29123960000288,
+      "frames": 360,
+      "cache_bytes": 660837,
+      "max_pts_error_s": 0.03899999999998727,
+      "peak_rss_bytes": 2040111104
+    },
+    "D02_20260915183328": {
+      "decode": 80.39207849944069,
+      "preprocess": 12.105424099980155,
+      "image_inference": 1.9198918000183767,
+      "min_free_bytes": 19767930880,
+      "decoded_frames": 14963,
+      "decode_errors": [],
+      "wall_s": 98.47489300000598,
+      "frames": 360,
+      "cache_bytes": 660473,
+      "max_pts_error_s": 0.03899999999998727,
+      "peak_rss_bytes": 2040111104
+    },
+    "D03_20260910194114": {
+      "decode": 92.61075999909372,
+      "preprocess": 12.093216800189111,
+      "image_inference": 1.9283118000312243,
+      "min_free_bytes": 19767025664,
+      "decoded_frames": 14964,
+      "decode_errors": [],
+      "wall_s": 110.74569039999915,
+      "frames": 360,
+      "cache_bytes": 661876,
+      "max_pts_error_s": 0.0759999999999934,
+      "peak_rss_bytes": 2040111104
+    },
+    "D03_20260913070642": {
+      "decode": 73.07767810040968,
+      "preprocess": 12.174175099906279,
+      "image_inference": 1.927396899976884,
+      "min_free_bytes": 19766198272,
+      "decoded_frames": 14988,
+      "decode_errors": [],
+      "wall_s": 89.90889140000218,
+      "frames": 360,
+      "cache_bytes": 662023,
+      "max_pts_error_s": 0.03899999999998727,
+      "peak_rss_bytes": 2040111104
+    },
+    "D07_20260916065832": {
+      "decode": 82.61821529944427,
+      "preprocess": 12.111648799866089,
+      "image_inference": 1.9404409999842755,
+      "min_free_bytes": 19765268480,
+      "decoded_frames": 14988,
+      "decode_errors": [],
+      "wall_s": 100.50536559999455,
+      "frames": 360,
+      "cache_bytes": 660687,
+      "max_pts_error_s": 0.03899999999998727,
+      "peak_rss_bytes": 2040111104
+    },
+    "D07_20260917184948": {
+      "decode": 88.02311440039193,
+      "preprocess": 11.837975100177573,
+      "image_inference": 1.9378945999778807,
+      "min_free_bytes": 19764363264,
+      "decoded_frames": 14956,
+      "decode_errors": [],
+      "wall_s": 104.02729559999716,
+      "frames": 360,
+      "cache_bytes": 661310,
+      "max_pts_error_s": 0.03899999999998727,
+      "peak_rss_bytes": 2040111104
     }
   },
   "sessions": [
@@ -37,6 +115,38 @@
       "total_s": 107.4744614000083,
       "free_after": 19759009792,
       "peak_rss_bytes": 2040274944,
+      "gpu_peak_allocated_bytes": 402995200
+    },
+    {
+      "device": "cuda",
+      "model": "OpenAI CLIP ViT-B/32",
+      "weight_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "source": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+      "preprocess": "Compose(\n    Resize(size=224, interpolation=bicubic, max_size=None, antialias=True)\n    CenterCrop(size=(224, 224))\n    <function _convert_image_to_rgb>\n    ToTensor()\n    Normalize(mean=(0.48145466, 0.4578275, 0.40821073), std=(0.26862954, 0.26130258, 0.27577711))\n)",
+      "torch": "2.8.0+cu128",
+      "clip_package": "1.0",
+      "pyav": "17.1.0",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "ram_bytes": 16868564992,
+      "initialization_s": 1.8743809999868972,
+      "text_encoding_s": 0.2036991999921156,
+      "free_before": 19769974784,
+      "cached": [
+        "D01_20260913072532"
+      ],
+      "extracted": [
+        "D02_20260914080031",
+        "D02_20260915183328",
+        "D03_20260910194114",
+        "D03_20260913070642",
+        "D07_20260916065832",
+        "D07_20260917184948"
+      ],
+      "total_s": 606.6259721000097,
+      "free_after": 19759022080,
+      "peak_rss_bytes": 2040111104,
       "gpu_peak_allocated_bytes": 402995200
     }
   ]

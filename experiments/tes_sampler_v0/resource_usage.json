@@ -1,0 +1,15 @@
+{
+  "weights_bytes": 353976522,
+  "runtime_cache_bytes": 9263968,
+  "local_delivery_npz_bytes": 4634341,
+  "algorithm_and_reports_bytes": 1719452,
+  "scratch_bytes": 13276,
+  "estimate_mib": 352.4852361679077,
+  "output_limit_bytes": 1000000000,
+  "reserve_bytes": 10737418240,
+  "free_before_original_experiment_bytes": 24971124736,
+  "free_before_resumed_session": 19769974784,
+  "free_after_evaluation": 19753562112,
+  "min_free_bytes": 19764363264,
+  "note": "Task-generated regular files, including duplicate local portable NPZ; filesystem metadata, OS paging and unrelated changes excluded. Sizes at reporting time."
+}
