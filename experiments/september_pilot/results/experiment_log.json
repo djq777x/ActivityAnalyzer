@@ -1,0 +1,960 @@
+{
+  "optical_flow": false,
+  "source_tree": "ab9d0b569ae1c2cbf111ae307181837d5ae4da26",
+  "disk_free_before_bytes": 24291631104,
+  "disk_free_at_report_bytes": 25222447104,
+  "completed": 14,
+  "stopped_setup_runs": 1,
+  "failed_runs": 0,
+  "run_output_bytes": 22959741,
+  "runs": [
+    {
+      "video_id": "D01_20260910194833",
+      "frame_counts": {
+        "decoded_frames": 14971,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_215204_065c5096",
+      "video": "D01_20260910194833.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 57,
+        "low_activity": 34,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 1.8851311998150777,
+        "global_difference": 50.24242469962337,
+        "local_grid": 12.915001499844948,
+        "decode": 234.46471900111646,
+        "total_wall": 311.1538731000037,
+        "normalization_fusion": 0.030400699994061142,
+        "candidate_selection": 0.3701232000021264,
+        "clip_export": 1.2976898999913828,
+        "visualization": 0.7182503000076395,
+        "paused_wall": 0,
+        "process_cpu": 302.328125
+      },
+      "peak_parent_rss_mb": 170.57421875,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00018797743055555557,
+          "raw_normalization_high": 0.003124418402777777,
+          "normalized_low": 0.038545220203501256,
+          "normalized_high": 0.2502970929235718
+        },
+        "local": {
+          "raw_normalization_low": 0.0035990740939353906,
+          "raw_normalization_high": 0.05177430560215724,
+          "normalized_low": 0.038105489185144614,
+          "normalized_high": 0.2600075903376654
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D01_20260913072532",
+      "frame_counts": {
+        "decoded_frames": 14984,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_215716_7afcae25",
+      "video": "D01_20260913072532.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 35,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.266050700302003,
+        "global_difference": 62.97952900045493,
+        "local_grid": 17.63419740005338,
+        "decode": 247.34246229934797,
+        "total_wall": 341.5104621999926,
+        "normalization_fusion": 0.010437800010549836,
+        "candidate_selection": 0.09832699999969918,
+        "clip_export": 0.0026492000033613294,
+        "visualization": 0.23482069998863153,
+        "paused_wall": 0,
+        "process_cpu": 334.390625
+      },
+      "peak_parent_rss_mb": 186.390625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00015862883391203704,
+          "raw_normalization_high": 0.004099487847222222,
+          "normalized_low": 0.0608254440495583,
+          "normalized_high": 0.27757616385272443
+        },
+        "local": {
+          "raw_normalization_low": 0.0031356327347392735,
+          "raw_normalization_high": 0.07720444407003621,
+          "normalized_low": 0.05855811862320757,
+          "normalized_high": 0.2804263808601195
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D02_20260914080031",
+      "frame_counts": {
+        "decoded_frames": 14985,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_220257_8f4c577f",
+      "video": "D02_20260914080031.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 57,
+        "low_activity": 35,
+        "high_activity": 28
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 1.9855078997643432,
+        "global_difference": 58.33532449997438,
+        "local_grid": 15.727370799650089,
+        "decode": 227.05883999976504,
+        "total_wall": 314.5166831999959,
+        "normalization_fusion": 0.021850800010724925,
+        "candidate_selection": 0.3826824999996461,
+        "clip_export": 0.011706599994795397,
+        "visualization": 0.8941792000114219,
+        "paused_wall": 0,
+        "process_cpu": 310.421875
+      },
+      "peak_parent_rss_mb": 197.34765625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.0002784548611111111,
+          "raw_normalization_high": 0.0021271874999999997,
+          "normalized_low": 0.202954351235362,
+          "normalized_high": 0.7262952285255478
+        },
+        "local": {
+          "raw_normalization_low": 0.005488518529338762,
+          "raw_normalization_high": 0.0375562962476785,
+          "normalized_low": 0.225968147485811,
+          "normalized_high": 0.7334696179080092
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D02_20260915183328",
+      "frame_counts": {
+        "decoded_frames": 14975,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_220812_b8e7e9d0",
+      "video": "D02_20260915183328.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 35,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.4550032005208777,
+        "global_difference": 65.62262179996469,
+        "local_grid": 18.908863100106828,
+        "decode": 260.2827658993483,
+        "total_wall": 359.8311783000099,
+        "normalization_fusion": 0.008658999999170192,
+        "candidate_selection": 0.10994789999676868,
+        "clip_export": 0.00463970001146663,
+        "visualization": 0.32134209999640007,
+        "paused_wall": 0,
+        "process_cpu": 350.796875
+      },
+      "peak_parent_rss_mb": 210.23046875,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.0005264409722222222,
+          "raw_normalization_high": 0.023145546874999996,
+          "normalized_low": 0.02396189001048079,
+          "normalized_high": 0.19580722571603026
+        },
+        "local": {
+          "raw_normalization_low": 0.009359259288447599,
+          "raw_normalization_high": 0.2913070367972056,
+          "normalized_low": 0.031112932751540638,
+          "normalized_high": 0.2573434278222043
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D03_20260910194114",
+      "frame_counts": {
+        "decoded_frames": 14976,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_221412_a9423b85",
+      "video": "D03_20260910194114.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 55,
+        "low_activity": 36,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.5321299002389424,
+        "global_difference": 63.01811889997043,
+        "local_grid": 18.365148600074463,
+        "decode": 301.18027029995574,
+        "total_wall": 398.2664250000089,
+        "normalization_fusion": 0.018996500002685934,
+        "candidate_selection": 0.2792466999962926,
+        "clip_export": 0.007788300004904158,
+        "visualization": 0.7314999999944121,
+        "paused_wall": 0,
+        "process_cpu": 387.234375
+      },
+      "peak_parent_rss_mb": 186.78125,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00011951859085648149,
+          "raw_normalization_high": 0.014914548611111111,
+          "normalized_low": 0.009963379072232178,
+          "normalized_high": 0.31847010823707705
+        },
+        "local": {
+          "raw_normalization_low": 0.002487986136328093,
+          "raw_normalization_high": 0.167421666505436,
+          "normalized_low": 0.017536650064135458,
+          "normalized_high": 0.4688864133861882
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D03_20260913070642",
+      "frame_counts": {
+        "decoded_frames": 15000,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_222050_c3243f82",
+      "video": "D03_20260913070642.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 57,
+        "low_activity": 34,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.61765600014769,
+        "global_difference": 65.27815700006613,
+        "local_grid": 19.51829060044838,
+        "decode": 259.6695587006834,
+        "total_wall": 359.94126429999596,
+        "normalization_fusion": 0.0220707999978913,
+        "candidate_selection": 0.2683412999904249,
+        "clip_export": 0.008596100000431761,
+        "visualization": 0.6469746000075247,
+        "paused_wall": 0,
+        "process_cpu": 349.5
+      },
+      "peak_parent_rss_mb": 194.9140625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00011585069444444446,
+          "raw_normalization_high": 0.00962470486111111,
+          "normalized_low": 0.0863741761150974,
+          "normalized_high": 0.4024885432071716
+        },
+        "local": {
+          "raw_normalization_low": 0.0022888889169165247,
+          "raw_normalization_high": 0.09765037068608218,
+          "normalized_low": 0.13214435500739055,
+          "normalized_high": 0.4257387082899743
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D07_20260916065832",
+      "frame_counts": {
+        "decoded_frames": 15000,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_222650_d6a54e57",
+      "video": "D07_20260916065832.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 35,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.497842199911247,
+        "global_difference": 64.20209259964759,
+        "local_grid": 18.24934529917664,
+        "decode": 998.8646147999971,
+        "total_wall": 1095.6746502999886,
+        "normalization_fusion": 0.010562299998127855,
+        "candidate_selection": 0.10482229999615811,
+        "clip_export": 0.0033248000108869746,
+        "visualization": 0.28025690000504255,
+        "paused_wall": 0,
+        "process_cpu": 349.0
+      },
+      "peak_parent_rss_mb": 199.16015625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00016992187500000004,
+          "raw_normalization_high": 0.010827005208333334,
+          "normalized_low": 0.048561696055049446,
+          "normalized_high": 0.3365979851689669
+        },
+        "local": {
+          "raw_normalization_low": 0.00355462962971069,
+          "raw_normalization_high": 0.11586796276022988,
+          "normalized_low": 0.0903705250505938,
+          "normalized_high": 0.46698060423428395
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D07_20260917184948",
+      "frame_counts": {
+        "decoded_frames": 14968,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_224506_3be1b4e3",
+      "video": "D07_20260917184948.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 35,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.158961899956921,
+        "global_difference": 57.586671200362616,
+        "local_grid": 15.173557600341155,
+        "decode": 244.27888200023153,
+        "total_wall": 331.1194625000062,
+        "normalization_fusion": 0.01689559999795165,
+        "candidate_selection": 0.28698639999493025,
+        "clip_export": 0.00857930000347551,
+        "visualization": 0.6800305999931879,
+        "paused_wall": 0,
+        "process_cpu": 323.6875
+      },
+      "peak_parent_rss_mb": 204.390625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.0001128472222222222,
+          "raw_normalization_high": 0.016511553819444434,
+          "normalized_low": 0.008571136676069586,
+          "normalized_high": 0.0895835175009039
+        },
+        "local": {
+          "raw_normalization_low": 0.0023229629635655633,
+          "raw_normalization_high": 0.2055666672786076,
+          "normalized_low": 0.012464510810421305,
+          "normalized_high": 0.12450479026346065
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D13_20260913073420",
+      "frame_counts": {
+        "decoded_frames": 14981,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_225037_121310fb",
+      "video": "D13_20260913073420.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 60,
+        "low_activity": 34,
+        "high_activity": 26
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.7036781003553187,
+        "global_difference": 67.4617710999446,
+        "local_grid": 19.28641959997185,
+        "decode": 296.4499794998701,
+        "total_wall": 399.2935467999923,
+        "normalization_fusion": 0.03773759999603499,
+        "candidate_selection": 0.3180030000075931,
+        "clip_export": 0.009320700002717786,
+        "visualization": 0.747751499991864,
+        "paused_wall": 0,
+        "process_cpu": 376.46875
+      },
+      "peak_parent_rss_mb": 178.5390625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.00027736979166666665,
+          "raw_normalization_high": 0.010091519097222218,
+          "normalized_low": 0.06377289733678877,
+          "normalized_high": 0.3606409043066012
+        },
+        "local": {
+          "raw_normalization_low": 0.005559629660798237,
+          "raw_normalization_high": 0.13356666666766004,
+          "normalized_low": 0.08253018516599636,
+          "normalized_high": 0.41351604165954026
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D13_20260913190700",
+      "frame_counts": {
+        "decoded_frames": 14965,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_225727_b553df1c",
+      "video": "D13_20260913190700.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 36,
+        "high_activity": 28
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.743861799724982,
+        "global_difference": 67.51285350015678,
+        "local_grid": 19.53039550020185,
+        "decode": 283.8651223993802,
+        "total_wall": 386.3325690000056,
+        "normalization_fusion": 0.008879400003934279,
+        "candidate_selection": 0.10928279999643564,
+        "clip_export": 0.005605099999229424,
+        "visualization": 0.2391189000045415,
+        "paused_wall": 0,
+        "process_cpu": 371.328125
+      },
+      "peak_parent_rss_mb": 187.2265625,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 5.568576388888889e-05,
+          "raw_normalization_high": 0.0033108593749999983,
+          "normalized_low": 0.042797789843091676,
+          "normalized_high": 0.17789523088246287
+        },
+        "local": {
+          "raw_normalization_low": 0.0011879629546310755,
+          "raw_normalization_high": 0.051712407211462606,
+          "normalized_low": 0.055957512738254785,
+          "normalized_high": 0.2303248900592741
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D15_20260912184209",
+      "frame_counts": {
+        "decoded_frames": 14801,
+        "sampled_frames": 2967,
+        "analyzed_frame_pairs": 2966,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_230354_dec2bf2c",
+      "video": "D15_20260912184209.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 590.0,
+      "windows": 120,
+      "invalid_intervals": [
+        {
+          "start": 450.0,
+          "end": 455.0
+        },
+        {
+          "start": 455.0,
+          "end": 460.0
+        }
+      ],
+      "decode_event_count": 1,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 55,
+        "low_activity": 34,
+        "high_activity": 29,
+        "insufficient_data": 2
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.584253200009698,
+        "global_difference": 63.70759030035697,
+        "local_grid": 18.148948800648213,
+        "decode": 255.58764629843063,
+        "total_wall": 352.95263110000815,
+        "normalization_fusion": 0.02610929998627398,
+        "candidate_selection": 0.35671480000019073,
+        "clip_export": 0.0074511999991955236,
+        "visualization": 0.7627460999938194,
+        "paused_wall": 0,
+        "process_cpu": 337.859375
+      },
+      "peak_parent_rss_mb": 196.70703125,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 0.0001803732638888889,
+          "raw_normalization_high": 0.005810095486111111,
+          "normalized_low": 0.05167729560369075,
+          "normalized_high": 0.2993875511915922
+        },
+        "local": {
+          "raw_normalization_low": 0.003545555571559817,
+          "raw_normalization_high": 0.08644944469359074,
+          "normalized_low": 0.058434465857995076,
+          "normalized_high": 0.3725621605898598
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D15_20260921070151",
+      "frame_counts": {
+        "decoded_frames": 15000,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_231449_3505397b",
+      "video": "D15_20260921070151.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 54,
+        "low_activity": 36,
+        "high_activity": 30
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.699507300465484,
+        "global_difference": 68.93586970011529,
+        "local_grid": 18.828974599702633,
+        "decode": 311.16663079969294,
+        "total_wall": 415.84240410001075,
+        "normalization_fusion": 0.024233399992226623,
+        "candidate_selection": 0.34409910000977106,
+        "clip_export": 1.4949226000026101,
+        "visualization": 0.8300989999988815,
+        "paused_wall": 0,
+        "process_cpu": 393.609375
+      },
+      "peak_parent_rss_mb": 168.08984375,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 5.6944444444444445e-05,
+          "raw_normalization_high": 0.0003452256944444444,
+          "normalized_low": 0.05787413429689851,
+          "normalized_high": 0.3535079795242396
+        },
+        "local": {
+          "raw_normalization_low": 0.0012148148187746605,
+          "raw_normalization_high": 0.006609629735040167,
+          "normalized_low": 0.06597555547690845,
+          "normalized_high": 0.39647123052702093
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D16_20260918065132",
+      "frame_counts": {
+        "decoded_frames": 15000,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_232145_4d5a79ce",
+      "video": "D16_20260918065132.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 34,
+        "high_activity": 30
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.3023872999910964,
+        "global_difference": 62.740448800017475,
+        "local_grid": 17.523612999691977,
+        "decode": 256.8212778987945,
+        "total_wall": 351.16036059999897,
+        "normalization_fusion": 0.026297199990949593,
+        "candidate_selection": 0.29722860000038054,
+        "clip_export": 0.00715400000626687,
+        "visualization": 0.688798000002862,
+        "paused_wall": 0,
+        "process_cpu": 339.609375
+      },
+      "peak_parent_rss_mb": 180.546875,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 8.118055555555556e-05,
+          "raw_normalization_high": 0.004735668402777776,
+          "normalized_low": 0.054394187211043714,
+          "normalized_high": 0.25524760489148596
+        },
+        "local": {
+          "raw_normalization_low": 0.001724814797906826,
+          "raw_normalization_high": 0.0690561112888778,
+          "normalized_low": 0.07789014547599164,
+          "normalized_high": 0.35548655027586534
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    },
+    {
+      "video_id": "D16_20260919185134",
+      "frame_counts": {
+        "decoded_frames": 14967,
+        "sampled_frames": 3000,
+        "analyzed_frame_pairs": 2999,
+        "note": "decoded includes decoder seek/lookahead and repeated frames after resume; sampled includes warmup"
+      },
+      "experiment_id": "20261129_232736_52132f44",
+      "video": "D16_20260919185134.mp4",
+      "analysis_seconds": 600,
+      "valid_seconds": 600.0,
+      "windows": 120,
+      "invalid_intervals": [],
+      "decode_event_count": 0,
+      "global_low_local_high_window_count": 0,
+      "state_counts": {
+        "medium_activity": 56,
+        "low_activity": 35,
+        "high_activity": 29
+      },
+      "review_counts": {},
+      "runtime": {
+        "preprocess": 2.3250447999016615,
+        "global_difference": 63.87513050000416,
+        "local_grid": 17.750817099993583,
+        "decode": 285.9607907002937,
+        "total_wall": 382.3468514999986,
+        "normalization_fusion": 0.0190703999978723,
+        "candidate_selection": 0.29235859999607783,
+        "clip_export": 0.006300199995166622,
+        "visualization": 0.6818971000029705,
+        "paused_wall": 0,
+        "process_cpu": 372.203125
+      },
+      "peak_parent_rss_mb": 191.328125,
+      "cpu_count": 24,
+      "memory_gb": 15.710075378417969,
+      "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "research_scope": "September pilot without optical flow",
+      "source_previously_used_for_training": null,
+      "normalization_thresholds": {
+        "global": {
+          "raw_normalization_low": 8.738715277777777e-05,
+          "raw_normalization_high": 0.002491319444444444,
+          "normalized_low": 0.048282436546023766,
+          "normalized_high": 0.32124376654281006
+        },
+        "local": {
+          "raw_normalization_low": 0.001852592607339223,
+          "raw_normalization_high": 0.04801944453866842,
+          "normalized_low": 0.05061351531373014,
+          "normalized_high": 0.31911624917144643
+        },
+        "flow": {
+          "raw_normalization_low": null,
+          "raw_normalization_high": null,
+          "normalized_low": null,
+          "normalized_high": null
+        }
+      },
+      "roi_condition": "full_frame",
+      "ground_truth_metrics_computed": false,
+      "export_status_counts": {},
+      "exported_clip_seconds_sum": 0.0
+    }
+  ]
+}
