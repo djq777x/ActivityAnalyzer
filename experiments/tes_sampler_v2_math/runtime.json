@@ -1,0 +1,23 @@
+{
+  "selection_and_exports_s": 10.220452300010948,
+  "input_hashes": {
+    "september_window_scores.csv": "cb22f04dcf9a07e77c0dc982565aacccec65b642fc929173c7e822dae76bd2e3",
+    "clip_window_scores.csv": "310ea11ad4a6464a86a42c84cb429536707a82e233a5c291db486b269b07480c",
+    "clip_frame_features.npz": "190f3b05bd7bfee20ea0fdbcd7bf86cd221d4014c45323b31a586d2a1df7941b",
+    "out_of_fold_predictions.csv.gz": "bb8a10373efa29ac136d543198af5a14b8ec35e2ed328a27d9d5a5a8cb953c51",
+    "selected_windows.csv.gz": "669046cc86f3634527ba1b8375ffb95931f10a5d8a1afe11bc692b6de357fca2",
+    "sampling_results.csv.gz": "27ba15f183dde266455767a5a5a85ce2534900b03f42fdbe6bc2c88759b70e49"
+  },
+  "config_hash": "9b6a8d4945f10387eb1dfb6886c17324bdfd3247121ba92461d5967008f503a7",
+  "free_before": 25205575680,
+  "free_after": 25204256768,
+  "eval_s": 1.8794255999964662,
+  "archived_metrics_checked": 65,
+  "eval_groups": 6762,
+  "min_free_end": 25202950144,
+  "annotation_sha256": {
+    "events.csv": "ada137c91509d755ecd412feec7a8c1fab442c2e783cfbe877b17b3e47ac9b8f",
+    "annotation_progress.csv": "275d4fd4699be4b4b3f33ed5fe768db0b5c37198c908818d70e7227f469daed6"
+  },
+  "independent_checks_and_plots_s": 1.4523748999927193
+}
