@@ -1,0 +1,10 @@
+{
+  "seconds": 1.5837051999988034,
+  "denominator": 110,
+  "a0_reference_verified": true,
+  "uniform_reference_verified": true,
+  "annotations_sha256": {
+    "events.csv": "ada137c91509d755ecd412feec7a8c1fab442c2e783cfbe877b17b3e47ac9b8f",
+    "annotation_progress.csv": "275d4fd4699be4b4b3f33ed5fe768db0b5c37198c908818d70e7227f469daed6"
+  }
+}
