@@ -1,0 +1,29 @@
+{
+  "inputs_sha256": {
+    "motion": "cb22f04dcf9a07e77c0dc982565aacccec65b642fc929173c7e822dae76bd2e3",
+    "motion_log": "79fd4f7d5745c49e11423ef0f4d4cee766bbf195de90732b3ad501cdaadb63e5",
+    "manifest": "5a91b0cd61a3b0eb59ee5a523f207b3fd10c1e9e80dc970a7093bc118de7f115",
+    "clip": "310ea11ad4a6464a86a42c84cb429536707a82e233a5c291db486b269b07480c",
+    "prompts": "33e81d6648d5d6c9c1d96caf975fff761fa02614f7a4f9bd8e60eeda66c0f83b",
+    "clip_log": "d6d88362a46e71ed8abd9855d6943a29b73605edd169c18392627c06a2fed1a5",
+    "cache": "190f3b05bd7bfee20ea0fdbcd7bf86cd221d4014c45323b31a586d2a1df7941b",
+    "events": "ada137c91509d755ecd412feec7a8c1fab442c2e783cfbe877b17b3e47ac9b8f",
+    "progress": "275d4fd4699be4b4b3f33ed5fe768db0b5c37198c908818d70e7227f469daed6",
+    "code": "042eb9ab47767b7ab5f96706b74751b6e336d54a2bcec625621064c01e622e63",
+    "config": "71e8602389befe9866436ffa110845c6e70d7ed6b3b2dece84eb1723cd864ed8"
+  },
+  "base": "a32956ee4aa787f14ba1b67f7c26208f25fac8a0",
+  "videos": [
+    "D01_20260913072532",
+    "D02_20260914080031",
+    "D02_20260915183328",
+    "D03_20260910194114",
+    "D03_20260913070642",
+    "D07_20260916065832",
+    "D07_20260917184948"
+  ],
+  "groups": 784,
+  "certain_events": 110,
+  "free_bytes_start": 24787959808,
+  "free_bytes_end": 24782012416
+}

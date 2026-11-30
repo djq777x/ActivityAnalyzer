@@ -1,0 +1,5 @@
+{
+ "base_commit":"a32956ee4aa787f14ba1b67f7c26208f25fac8a0",
+ "inputs":{"motion":"experiments/september_pilot/results/september_window_scores.csv","motion_log":"experiments/september_pilot/results/experiment_log.json","selection":"experiments/september_pilot/results/september_pilot_selection.csv","clip":"experiments/tes_sampler_v0/clip_window_scores.csv","prompts":"experiments/tes_sampler_v0/clip_prompts.json","clip_log":"experiments/tes_sampler_v0/clip_extraction_log.json","cache":"local: clip_frame_features.npz","annotations":"local: events.csv + annotation_progress.csv"},
+ "model":"OpenAI CLIP ViT-B/32","frame_offsets_s":[0.5,2.5,4.5],"seconds":5,"budgets":[0.05,0.10,0.20,0.40],"rank":"(average tied rank - 1)/(N - 1); constant 0.5","groups":{"A":["clip"],"B":["clip","global"],"C":["clip","local"],"D":["clip","global","local"]},"fusion":"arithmetic mean; raw motion polarity for all queries","radius_s":15,"candidate_multiplier":6,"backbone_fraction":0.5,"extension":"FIFO from score-sorted backbone, left then right, adjacent visual cosine >= per-video adjacent median; facility fallback","seed":null
+}
