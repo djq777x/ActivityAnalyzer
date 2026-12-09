@@ -1,0 +1,1 @@
+{"base":"2ccbe4443426f898f030cc0f804b1df3477eb47c","budgets":[0.05,0.1,0.2,0.4],"radius_s":15,"seconds":5,"phase":0.5,"tasks":["running","walking","eating","resting","mounting","following"],"aliases":{"C1":"B7","C4":"A6"}}

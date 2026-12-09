@@ -1,0 +1,17 @@
+{
+  "annotation_sha256": {
+    "events.csv": "ada137c91509d755ecd412feec7a8c1fab442c2e783cfbe877b17b3e47ac9b8f",
+    "annotation_progress.csv": "275d4fd4699be4b4b3f33ed5fe768db0b5c37198c908818d70e7227f469daed6"
+  },
+  "unique_groups": 2688,
+  "events": 110,
+  "archive_checks_passed": true,
+  "eval_seconds": 1.2987131000118097,
+  "original_cache_hashes": {
+    "september_window_scores.csv": "cb22f04dcf9a07e77c0dc982565aacccec65b642fc929173c7e822dae76bd2e3",
+    "clip_window_scores.csv": "310ea11ad4a6464a86a42c84cb429536707a82e233a5c291db486b269b07480c",
+    "clip_frame_features.npz": "190f3b05bd7bfee20ea0fdbcd7bf86cd221d4014c45323b31a586d2a1df7941b"
+  },
+  "A0_order_groups": 168,
+  "C4_scores_verified": 42
+}

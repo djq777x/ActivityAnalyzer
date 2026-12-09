@@ -1,0 +1,11 @@
+{
+  "base": "2ccbe4443426f898f030cc0f804b1df3477eb47c",
+  "input_sha256": {
+    "window_evidence.csv.gz": "51c63d94444f5868e283fa5f88686b1dad160a00e596d897e6b38f1940fdc471",
+    "selected_windows.csv.gz": "8b7ca0497ccfd5e35b621e314955154741658b7271eab53acae3e9061e6192ad",
+    "math_sampling.py": "c6cc3123662a071d9f08be1bf25c92cf584935116ef1406cf786e7766402c14b"
+  },
+  "cache_read_s": 0.16407349999644794,
+  "selection_s": 1.7598012001399184,
+  "verified_order_groups": 672
+}
