@@ -1,0 +1,2 @@
+﻿video_id,windows,rows,full_rows,same,probability_delta,frames,read_s,detector_s,tracker_s,behavior_s,detector_calls,tracker_calls,behavior_calls,expert_wall_s
+D01_20260913072532,12,779,779,True,0.0,1499.0,34.60847930016462,35.780328035354614,2.955554598767776,5.19382009858964,1499.0,1499.0,779.0,144.43276110000443

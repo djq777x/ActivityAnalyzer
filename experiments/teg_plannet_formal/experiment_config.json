@@ -1,0 +1,46 @@
+{
+  "limits": [
+    12,
+    24,
+    48
+  ],
+  "train_seeds": [
+    42,
+    43,
+    44
+  ],
+  "hidden": [
+    128,
+    64
+  ],
+  "epochs": 100,
+  "patience": 15,
+  "lr": 0.001,
+  "lambda_candidates": [
+    0,
+    0.002,
+    0.01
+  ],
+  "count_scale": 20,
+  "review_seconds": 600,
+  "core": "Walking",
+  "tiou": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "merge_s": 0.04,
+  "depth": 3,
+  "task_queries": "10 non-overlapping 60s existence queries + full 600s location and count; all share full timeline",
+  "quality_tolerance": 0.02,
+  "error_limits": {
+    "existence": 0,
+    "count": 0,
+    "location": 0.1
+  },
+  "soft_risk_limits": [
+    0.05,
+    0.1
+  ],
+  "price_unit": "loss per 5s window"
+}

@@ -1,0 +1,15 @@
+local/
+figures/
+__pycache__/
+*.pt
+*.pth
+*.npz
+*.mp4
+*.log
+data/*.csv
+!data/split_manifest.csv
+results/*.csv
+!results/engineering_checks.csv
+!results/sparse_verification.csv
+!results/development_reproduction.csv
+!results/stage_status.csv
