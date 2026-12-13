@@ -1,0 +1,34 @@
+{
+  "video": "D01_20260913072532",
+  "task": "Walking",
+  "type": "scene detection and counting",
+  "seconds": 600,
+  "window_s": 5,
+  "limits": [
+    48,
+    12,
+    24
+  ],
+  "initial_fraction": 0.5,
+  "explore_period": 4,
+  "reserve": "steps 4,8,... and last if incomplete block (ceil 25%) for P4/P5; fallback Explore",
+  "merge_s": 0.04,
+  "edge_s": 0.04,
+  "tiou": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "radius_s": 15,
+  "explore": "B5 weighted facility marginal gain over observed or committed IDs, (G+C)/2, earliest ID on ties",
+  "expand": "Adjacent unseen window at an observed run edge touched within 40 ms by a Walking scene. Rank lexicographically by non-stale, bridge, fused score, resulting run length, earlier ID. Stale if originating run contains a past Expand without Walking. P4 freezes ranking from initial observations. P5 recomputes each step. No early stop.",
+  "methods": [
+    "Uniform",
+    "Top-K",
+    "B5-Full",
+    "Fixed Explore",
+    "Fixed neighborhood",
+    "Dynamic",
+    "Full Scan"
+  ]
+}
