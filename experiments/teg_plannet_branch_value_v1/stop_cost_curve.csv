@@ -1,0 +1,9 @@
+﻿task,depth,seconds,loss
+count,0,0,6.90625
+count,1,5,6.302083333
+count,2,10,5.84375
+count,3,15,5.520833333
+location,0,0,0.6215119495
+location,1,5,0.5781351683
+location,2,10,0.5459396902
+location,3,15,0.5211741597

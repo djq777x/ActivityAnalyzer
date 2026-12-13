@@ -1,0 +1,42 @@
+{
+  "video": "D01_20260913072532",
+  "task": "Walking",
+  "type": "count and location",
+  "seconds": 600,
+  "window_s": 5,
+  "limits": [
+    12,
+    24,
+    48
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "initial": "archived half; additionally quarter when available (24/48)",
+  "snapshots": "initial, halfway, remaining 3/2/1; additional uniform/top-k with rule continuation",
+  "max_candidates": 6,
+  "explore_slots": 2,
+  "depth": 3,
+  "tiou": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "epsilon": 1e-10,
+  "explore_period": 4,
+  "edge_s": 0.04,
+  "merge_s": 0.04,
+  "radius_s": 15,
+  "phase": "V0 half-budget schedule anchored at limit/2, steps before half use modulo 4 from start",
+  "candidate_order": "V0 first; highest B5 marginal; best left/right; fill to 4 expansion then explore; one ID once. Ties earliest except V0 priority. STOP separate.",
+  "policies": "P0 mean of five random paths; P1 V0; P2 fixed queue from root until limit (not restricted to shortlist), P3-P5 rolling oracle depth min(1/2/3, steps remaining in equal 3-step comparison); optimal ties use first candidate",
+  "cost": "one five-second window per non-STOP, no cost coefficient",
+  "tasks": [
+    "location",
+    "count"
+  ]
+}
