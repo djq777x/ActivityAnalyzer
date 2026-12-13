@@ -24,7 +24,14 @@ def infer(video,out,mode='Sparse'):
     ns=dict(here=out,base=base,video=video,old=E/'tes_sampler_integration',args=SimpleNamespace(ffmpeg=os.environ['TEG_FFMPEG']),
         choices={mode:ids},names={mode:mode.lower()},selection_s={mode:0},cfg=json.loads((D/'inference_protocol.json').read_text()))
     exec(lib,ns)
-    times,end=ns['read_pts']()
+    from mapped_video import mapped_pts
+    times=mapped_pts(video)
+    if times is None:
+        times,end=ns['read_pts']()
+    else:
+        end=video.stat().st_size
+        body=body.replace('"mpeg","-i",bounded','"mov","-i",str(video)')
+        assert '"mov","-i",str(video)' in body
     ns.update(times=times,byte_end=end)
     if (out/'window_runtime.csv').exists():
         done=pd.read_csv(out/'window_runtime.csv')

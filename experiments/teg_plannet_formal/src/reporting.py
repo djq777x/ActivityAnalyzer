@@ -55,7 +55,7 @@ def report(complete,envs,summary=None,plots=None):
         est=f'{r.metadata_MiB:.1f}' if pd.notna(r.metadata_MiB) else '未知'
         lines.append(f'| {name} | {r.split} | {est} |')
     lines+=['',f'缺失文件合计 {int(missing.bytes.sum()):,} 字节（{missing.bytes.sum()/2**30:.3f} GiB）。','历史探测表记录了原片大小，待传文件到达后再次逐条核对。密度、光照、遮挡和行为分布尚需人工核实。','',
-        '请同步 X-AnyLabeling 场景事件导出 events.csv、annotation_progress.csv。原七条先还原文件，无需重复标注。其余十三条完整审核 0–600 秒，包含无事件时段，不能以空事件表代替进度证明。']
+        '请同步 X-AnyLabeling 场景事件导出 events.csv、annotation_progress.csv。已核对的六条无需重复标注；请保留现有行并合并 D01 的原始记录。其余十三条完整审核 0–600 秒，包含无事件时段，不能以空事件表代替进度证明。']
     (REPORT/'dataset_report.md').write_text('\n'.join(lines),encoding='utf8')
     if not complete:
         (REPORT/'training_report.md').write_text('# 正式训练尚未执行\n\n未满足 20 条可核验录像和完整原始标注条件。已通过开发检查的录像数为 '+str(len(envs))+'。未拟合正式参数、未保存正式模型权重。engineering_checks.csv 如存在，仅为真实数据前后向及预算控制单元检查。',encoding='utf8')
@@ -72,4 +72,9 @@ def report(complete,envs,summary=None,plots=None):
         s='# 正式评估\n\n按原片汇总，种子标准差与逐视频结果应同时检查。低成本历史耗时和缓存回放不等同于在线端到端。\n\n'
         s+='\n~~~\n'+summary[['task','policy','mode','cap','loss_mean','loss_std','observed_mean','F1_10_mean','F1_30_mean','F1_50_mean']].round(4).to_string(index=False)+'\n~~~\n'
         s+='\n风险和动作误差见 risk_prediction_metrics.csv、action_value_metrics.csv。按任务与预算核对 P7 与 P3/P4/P5/P6 及 A0–A5，若验证收益不稳定，保留简化方案。测试集仅四条，未据此定型。'
+    if (REPORT/'development_cv.md').exists():
+        s+='\n\n[开发组交叉验证](development_cv.md)已单独完成，不能作为正式测试。详细输入复核见[转移审计](transfer_audit.md)。'
+        if not complete:
+            with (REPORT/'training_report.md').open('a',encoding='utf8') as h:
+                h.write('\n\n另有六条训练组视频的计数与定位开发验证，三折、三种子、八种模型配置。权重仅在本地 development_weights 中。详见 [开发组结果](development_cv.md)。')
     (REPORT/'formal_experiment_report.md').write_text(s,encoding='utf8')

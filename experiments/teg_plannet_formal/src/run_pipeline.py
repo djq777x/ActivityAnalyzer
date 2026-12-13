@@ -12,7 +12,9 @@ def prepare(v,job):
             if not (folder/rel).is_file() or sha(folder/rel)!=digest:raise ValueError('Invalid cached artifact '+rel)
     cap=cv2.VideoCapture(str(p))
     shape=[int(cap.get(i)) for i in [3,4,5]];cap.release()
-    if shape!=[2560,1440,25]:raise ValueError('Unsupported historical tool input '+str(shape))
+    from mapped_video import mapping,validate
+    if mapping(p) is not None:validate(p,folder)
+    elif shape!=[2560,1440,25]:raise ValueError('Unsupported historical tool input '+str(shape))
     low=evidence(p,folder/'evidence.csv')
     if v==D01:
         config=json.loads((BEH/'experiment_config.json').read_text())
@@ -79,6 +81,8 @@ def main():
     if envs:
         save(DATA/'state_sources.csv',pd.concat([read(LOCAL/v/'sources.csv') for v in envs]))
     print(len(envs),'ready of 20, originals verified:',verified,flush=True)
+    from transfer_audit import audit
+    audit()
     if (H/'src/ablation.py').exists():
         from ablation import execute
         execute(jobs,envs,verified)

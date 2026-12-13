@@ -15,3 +15,10 @@ $env:TEG_ANNOTATIONS = 'D:\djq\9月'
 - [阶段报告](reports/formal_experiment_report.md)
 
 只运行 D01 工程测试可执行同一 Python 下的 experiments/teg_plannet_formal/src/test_development.py。未提供数据时正式训练保持暂停。
+
+## 前 600 秒导出与开发验证
+
+若传入带原视频名的前 600 秒 MP4，需同步 video_mapping.csv（与已核验的 6 条导出同格式），保留转移清单和原始帧相对 PTS。按文件名合并多批清单，不要丢失前批映射。默认 25 fps 指名义帧率，导出按 PTS 归窗。运行 src/run_pipeline.py 后，在同一根目录可运行 python -B experiments/teg_plannet_formal/src/development_cv.py 做单独的六视频开发组验证。请保留原工作区的全部私有缓存及上游依赖。
+
+- [转移校验](reports/transfer_audit.md)
+- [开发组交叉验证报告](reports/development_cv.md)

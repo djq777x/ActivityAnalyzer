@@ -63,7 +63,12 @@ def inventory():
         duration=r.duration_sec
         size=r.file_size_bytes
         actual=p.stat().st_size if p else None
-        if p and actual!=size:p=None
+        exported=False
+        if p and actual!=size:
+            from mapped_video import mapping
+            link=mapping(p)
+            if link is None or link.file!=p.name or link.bytes!=actual:p=None
+            else:exported=True
         stamp=''
         if p:
             # Hash only the bounded input prefix for source grouping.
@@ -71,7 +76,7 @@ def inventory():
             if stamp in hashes:raise ValueError('Duplicate recording prefix: '+v)
             hashes.add(stamp)
         videos.append(dict(**key,file_name=v+'.mp4' if v else '',available=bool(p),bytes=size,duration_s=duration,
-            metadata_MiB=round(size/2**20,1),local_bytes=actual,
+            metadata_MiB=round(size/2**20,1),local_bytes=actual,mapped_export=exported,
             global_archive=v in catalog.index,clip_archive=v in old,expert_archive=v==D01,prefix_hash=stamp))
         group=hist[hist.video_id==v];status='archived' if v in old else 'missing'
         try:
