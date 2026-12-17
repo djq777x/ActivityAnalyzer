@@ -1,0 +1,46 @@
+{
+  "base": "d9911023ea68f9e4f01a55fec2f5d476f81fc786",
+  "data": "teg_plannet_formal/loo7",
+  "folds": 7,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "hidden": [
+    128,
+    64
+  ],
+  "window_s": 5,
+  "limits": [
+    12,
+    24,
+    48
+  ],
+  "candidates": 6,
+  "initial_fraction": 0.5,
+  "scale_M": 20,
+  "threshold_M_events": 0.5,
+  "threshold_source": "loo7/settings.csv A2 validation by fold and seed",
+  "tasks": [
+    "location",
+    "count",
+    "existence"
+  ],
+  "protocol": "formal/experiment_config.json",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "batch": 128,
+  "epochs": 100,
+  "patience": 15,
+  "huber_delta": 0.1,
+  "loss": "R + I + G1 + M auxiliary Huber losses, equal weights",
+  "merge_s": 0.04,
+  "tiou": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "roi": "prediction full frame; annotation scope unverified",
+  "llm": false
+}

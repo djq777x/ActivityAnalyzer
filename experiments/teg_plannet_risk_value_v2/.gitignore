@@ -1,0 +1,7 @@
+local/
+__pycache__/
+*.log
+*.pt
+fixed_queries.csv
+stop_queries.csv
+
