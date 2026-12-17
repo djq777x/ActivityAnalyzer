@@ -1,0 +1,38 @@
+{
+  "source": "4a5aa4d59a7728984e44d0d059aa2898d000971f",
+  "protocol": "../teg_plannet_clad_oracle_v1",
+  "splits": [
+    "participant",
+    "video_only"
+  ],
+  "model": "A2",
+  "params": 17219,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "weights": [
+    0,
+    0.01,
+    0.1,
+    0.5,
+    1
+  ],
+  "tau": "training median positive gap > 1e-7",
+  "loss": "V1 Huber + lambda * mean over informative states of mean ordered-pair softplus",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "epochs": 100,
+  "patience": 15,
+  "batch": 128,
+  "window_seconds": 5,
+  "budget_percent": [
+    10,
+    20,
+    40
+  ],
+  "stop": false,
+  "anchor": "A2 seed 42",
+  "threads": 2
+}

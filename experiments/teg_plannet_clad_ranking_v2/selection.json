@@ -1,0 +1,20 @@
+{
+  "tau": 0.13333334028720856,
+  "weights": [
+    0.0,
+    0.01,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "selected": 0.5,
+  "challenger": 0.5,
+  "tol": 1e-07,
+  "criterion": "lowest mean validation regret on informative states; ties: higher pair accuracy, smaller weight",
+  "baseline_identical": true
+}
