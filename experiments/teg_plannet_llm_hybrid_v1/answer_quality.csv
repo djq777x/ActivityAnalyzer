@@ -1,0 +1,7 @@
+task,policy,sum,count,mean
+count,H5,8,21,0.38095238095238093
+count,H6,8,21,0.38095238095238093
+existence,H5,0,21,0.0
+existence,H6,0,21,0.0
+location,H5,0,21,0.0
+location,H6,0,21,0.0

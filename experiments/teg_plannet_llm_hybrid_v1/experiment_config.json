@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 42,
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "pool": 6,
+  "keep": 3,
+  "scope": [
+    0,
+    600
+  ],
+  "seconds": 5,
+  "behavior": "Walking",
+  "stop": "only H6stop",
+  "device": "cuda",
+  "dtype": "float16",
+  "decode": "constrained label logits, greedy",
+  "retries": 1
+}
