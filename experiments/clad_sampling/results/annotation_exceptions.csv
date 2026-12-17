@@ -1,0 +1,25 @@
+video,rater,line,raw,a,b,task,span_frames_inclusive,status,start,end
+video_21,annot5934854.txt,15,(Both) Payment of Bill,3780,4090,other,311,end_outside,7558.0,8179.0
+video_22,annot2282017.txt,27,(Customer) Places mug on table,2427,2500,other,74,end_outside,9704.0,9999.0
+video_22,annot3550536.txt,12,(Customer) takes drink,2402,2500,other,99,end_outside,9604.0,9999.0
+video_22,annot3786664.txt,42,(Customer) Talking,2479,2500,other,22,end_outside,9912.0,9999.0
+video_22,annot6930128.txt,32,(Customer) talking ,2446,2500,other,55,end_outside,9780.0,9999.0
+video_24,annot4345646.txt,16,(Customer) eats with spoon,2314,2500,eating,187,end_outside,9252.0,9999.0
+video_24,annot7389440.txt,18,(Customer) eating,2285,2500,eating,216,end_outside,9136.0,9999.0
+video_24,annot7393268.txt,15,(Customer) eating,2288,2500,eating,213,end_outside,9148.0,9999.0
+video_30,annot4784295.txt,6,(Both) conversing,212,208,other,-3,reversed,211.0,208.0
+video_36,annot3855428.txt,19,(Both) Payment Of food,1600,1780,other,181,end_outside,1599.0,1778.0
+video_37,annot2499728.txt,27,(Customer) Leaving,1820,1885,other,66,end_outside,1819.0,1884.0
+video_37,annot5606395.txt,34,(Both) Lunch service,1,1890,other,1890,end_outside,0.0,1884.0
+video_41,annot3751099.txt,25,(Both) Lunch in Restaurant,1,1470,other,1470,end_outside,0.0,1467.0
+video_46,annot9874824.txt,12,puts phone down,1755,1749,other,-5,reversed,3508.0,3498.0
+video_47,annot9676714.txt,9,school work,1,3500,other,3500,end_outside,0.0,6433.0
+video_48,annot2931927.txt,17,working in office,1,800,other,800,end_outside,0.0,776.0
+video_49,annot5569612.txt,19,Uni Work,1,767,other,767,end_outside,0.0,750.0
+video_50,annot3443212.txt,12,Working Activity,13,700,other,688,end_outside,12.0,696.0
+video_55,annot7588939.txt,1,Opening laptop,866,71,other,-794,reversed,865.0,71.0
+video_6,annot9963123.txt,26,newspaper used,750,1470,other,721,end_outside,749.0,1460.0
+video_60,annot7820901.txt,12,Using headphones,1,650,other,650,end_outside,0.0,648.0
+video_60,annot7820901.txt,13,Working,1,650,other,650,end_outside,0.0,648.0
+video_62,annot8746168.txt,9,doing work,1,372,other,372,end_outside,0.0,361.0
+video_7,annot7521566.txt,1,Taking and opening the box,1450,29,other,-1420,reversed,1449.0,29.0

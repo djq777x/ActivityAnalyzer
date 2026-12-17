@@ -1,0 +1,8 @@
+{
+ "schema":1,
+ "alpha":{"running":0.5,"walking":0.8,"eating":1,"resting":0.75,"mounting":1,"following":1,"mounting_acceptance":1},
+ "motion":{"running":"high","walking":"high","eating":"neutral","resting":"low","mounting":"neutral","following":"neutral","mounting_acceptance":"neutral"},
+ "lambda":0.22,"mu":0.12,"bin_seconds":60,"neighborhood_seconds":15,
+ "offsets":[0.5,2.5,4.5],"pool":"mean","budgets":[0.05,0.1,0.2,0.4],
+ "weight_sha256":"40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+}
