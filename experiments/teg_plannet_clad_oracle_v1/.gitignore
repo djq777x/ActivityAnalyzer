@@ -1,0 +1,9 @@
+local/
+**/local/
+__pycache__/
+*.pt
+*.npz
+*.zip
+*.mp4
+*.log
+*.bin

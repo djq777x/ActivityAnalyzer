@@ -1,0 +1,78 @@
+{
+  "source": "6a8343d69e35b6984e844204fdaa58b969dc05a8",
+  "main": {
+    "train_subjects": [
+      1,
+      2
+    ],
+    "validation_subjects": [
+      4,
+      5
+    ],
+    "test_subjects": [
+      3
+    ],
+    "cross_group": "separate bridge diagnostic"
+  },
+  "secondary": {
+    "group": "video",
+    "sizes": [
+      36,
+      13,
+      13
+    ],
+    "split_seed": 42,
+    "attempts": 5000
+  },
+  "tasks": [
+    "existence",
+    "count",
+    "location"
+  ],
+  "classes": [
+    "eating",
+    "drinking",
+    "pouring",
+    "stirring"
+  ],
+  "budgets": [
+    10,
+    20,
+    40
+  ],
+  "window_seconds": 5,
+  "full_scan": "include residual tail",
+  "k": "floor(duration * b/100 /5)",
+  "seed_k": "min(k,max(1,floor(k/2)))",
+  "menu_max": 6,
+  "oracle": "observed intersection only; confidence omitted",
+  "model": "formal TEGPlanNet A2",
+  "hidden": [
+    128,
+    64
+  ],
+  "train_seeds": [
+    42,
+    43,
+    44
+  ],
+  "loss": "Huber delta=0.1 summed R,I,G",
+  "label_horizon": 3,
+  "scale": "maximum per-class event count on fitting videos",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "patience": 15,
+  "epochs": 100,
+  "batch": 128,
+  "price_grid": [
+    0,
+    0.002,
+    0.01
+  ],
+  "soft_limits": [
+    0.05,
+    0.1
+  ],
+  "validation_loss_tolerance": 0.02,
+  "aggregate": "macro over original videos after seed and target means, all and positive reported separately"
+}

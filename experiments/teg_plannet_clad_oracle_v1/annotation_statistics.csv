@@ -1,0 +1,17 @@
+split,target,videos,events,positive,negative
+bridge,eating,12,46,12,0
+bridge,drinking,12,31,12,0
+bridge,pouring,12,4,4,8
+bridge,stirring,12,0,0,12
+test,eating,10,27,5,5
+test,drinking,10,15,5,5
+test,pouring,10,13,5,5
+test,stirring,10,3,2,8
+train,eating,25,78,15,10
+train,drinking,25,57,19,6
+train,pouring,25,25,12,13
+train,stirring,25,6,4,21
+validation,eating,15,30,10,5
+validation,drinking,15,30,15,0
+validation,pouring,15,12,6,9
+validation,stirring,15,1,1,14
