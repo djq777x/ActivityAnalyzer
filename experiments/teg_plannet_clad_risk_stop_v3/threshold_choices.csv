@@ -1,0 +1,241 @@
+mode,weight,scope,rule,tol,feasible,setting
+mask,0.0,count,S7,0.01,True,"{'R': 0.2, 'I': 0.2, 'G': 0.05}"
+mask,0.0,count,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.0,count,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.0,existence,S7,0.01,True,"{'R': 0.2, 'I': 0.1, 'G': 0.01}"
+mask,0.0,existence,S7,0.03,True,"{'R': 0.05, 'I': 0.01, 'G': 0.1}"
+mask,0.0,existence,S7,0.05,True,"{'R': 0.2, 'I': 0.2, 'G': 0.1}"
+mask,0.0,location,S7,0.01,True,"{'R': 0.2, 'I': 0.1, 'G': 0.01}"
+mask,0.0,location,S7,0.03,True,"{'R': 0.05, 'I': 0.1, 'G': 0.05}"
+mask,0.0,location,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.0,unified,S7,0.01,True,"{'R': 0.05, 'I': 0.01, 'G': 0.05}"
+mask,0.0,unified,S7,0.03,True,"{'R': 0.2, 'I': 0.2, 'G': 0.05}"
+mask,0.0,unified,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,count,S7,0.01,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,count,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,count,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,existence,S7,0.01,True,"{'R': 0.05, 'I': 0.05, 'G': 0.1}"
+mask,0.5,existence,S7,0.03,True,"{'R': 0.2, 'I': 0.2, 'G': 0.05}"
+mask,0.5,existence,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,location,S7,0.01,True,"{'R': 0.2, 'I': 0.1, 'G': 0.01}"
+mask,0.5,location,S7,0.03,True,"{'R': 0.2, 'I': 0.1, 'G': 0.1}"
+mask,0.5,location,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,unified,S7,0.01,True,"{'R': 0.2, 'I': 0.1, 'G': 0.01}"
+mask,0.5,unified,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+mask,0.5,unified,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,count,S0,0.01,True,{}
+normal,0.0,count,S0,0.03,True,{}
+normal,0.0,count,S0,0.05,True,{}
+normal,0.0,count,S1,0.01,True,{'N': 1.0}
+normal,0.0,count,S1,0.03,True,{'N': 1.0}
+normal,0.0,count,S1,0.05,True,{'N': 1.0}
+normal,0.0,count,S2,0.01,True,{'R': 0.05}
+normal,0.0,count,S2,0.03,True,{'R': 0.4}
+normal,0.0,count,S2,0.05,True,{'R': 0.4}
+normal,0.0,count,S3,0.01,True,{'I': 0.01}
+normal,0.0,count,S3,0.03,True,{'I': 0.2}
+normal,0.0,count,S3,0.05,True,{'I': 0.2}
+normal,0.0,count,S4,0.01,True,{'G': 0.01}
+normal,0.0,count,S4,0.03,True,{'G': 0.1}
+normal,0.0,count,S4,0.05,True,{'G': 0.1}
+normal,0.0,count,S5,0.01,True,"{'R': 0.05, 'I': 0.05}"
+normal,0.0,count,S5,0.03,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.0,count,S5,0.05,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.0,count,S6,0.01,True,"{'R': 0.1, 'G': 0.05}"
+normal,0.0,count,S6,0.03,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.0,count,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.0,count,S7,0.01,True,"{'R': 0.1, 'I': 0.1, 'G': 0.05}"
+normal,0.0,count,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,count,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,count,legacy,0.01,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.0,count,legacy,0.03,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.0,count,legacy,0.05,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.0,existence,S0,0.01,True,{}
+normal,0.0,existence,S0,0.03,True,{}
+normal,0.0,existence,S0,0.05,True,{}
+normal,0.0,existence,S1,0.01,True,{'N': 3.0}
+normal,0.0,existence,S1,0.03,True,{'N': 2.0}
+normal,0.0,existence,S1,0.05,True,{'N': 1.0}
+normal,0.0,existence,S2,0.01,False,none
+normal,0.0,existence,S2,0.03,True,{'R': 0.05}
+normal,0.0,existence,S2,0.05,True,{'R': 0.4}
+normal,0.0,existence,S3,0.01,True,{'I': 0.001}
+normal,0.0,existence,S3,0.03,True,{'I': 0.01}
+normal,0.0,existence,S3,0.05,True,{'I': 0.2}
+normal,0.0,existence,S4,0.01,True,{'G': 0.002}
+normal,0.0,existence,S4,0.03,True,{'G': 0.01}
+normal,0.0,existence,S4,0.05,True,{'G': 0.05}
+normal,0.0,existence,S5,0.01,True,"{'R': 0.01, 'I': 0.001}"
+normal,0.0,existence,S5,0.03,True,"{'R': 0.05, 'I': 0.1}"
+normal,0.0,existence,S5,0.05,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.0,existence,S6,0.01,True,"{'R': 0.01, 'G': 0.05}"
+normal,0.0,existence,S6,0.03,True,"{'R': 0.05, 'G': 0.1}"
+normal,0.0,existence,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.0,existence,S7,0.01,True,"{'R': 0.01, 'I': 0.05, 'G': 0.05}"
+normal,0.0,existence,S7,0.03,True,"{'R': 0.05, 'I': 0.1, 'G': 0.1}"
+normal,0.0,existence,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,existence,legacy,0.01,True,"{'P': 0.002, 'C': 0.05}"
+normal,0.0,existence,legacy,0.03,True,"{'P': 0.002, 'C': 0.05}"
+normal,0.0,existence,legacy,0.05,True,"{'P': 0.002, 'C': 0.05}"
+normal,0.0,location,S0,0.01,True,{}
+normal,0.0,location,S0,0.03,True,{}
+normal,0.0,location,S0,0.05,True,{}
+normal,0.0,location,S1,0.01,True,{'N': 2.0}
+normal,0.0,location,S1,0.03,True,{'N': 1.0}
+normal,0.0,location,S1,0.05,True,{'N': 1.0}
+normal,0.0,location,S2,0.01,True,{'R': 0.05}
+normal,0.0,location,S2,0.03,True,{'R': 0.2}
+normal,0.0,location,S2,0.05,True,{'R': 0.4}
+normal,0.0,location,S3,0.01,True,{'I': 0.05}
+normal,0.0,location,S3,0.03,True,{'I': 0.1}
+normal,0.0,location,S3,0.05,True,{'I': 0.2}
+normal,0.0,location,S4,0.01,True,{'G': 0.002}
+normal,0.0,location,S4,0.03,True,{'G': 0.01}
+normal,0.0,location,S4,0.05,True,{'G': 0.05}
+normal,0.0,location,S5,0.01,True,"{'R': 0.4, 'I': 0.05}"
+normal,0.0,location,S5,0.03,True,"{'R': 0.2, 'I': 0.2}"
+normal,0.0,location,S5,0.05,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.0,location,S6,0.01,True,"{'R': 0.05, 'G': 0.1}"
+normal,0.0,location,S6,0.03,True,"{'R': 0.2, 'G': 0.1}"
+normal,0.0,location,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.0,location,S7,0.01,True,"{'R': 0.4, 'I': 0.05, 'G': 0.1}"
+normal,0.0,location,S7,0.03,True,"{'R': 0.2, 'I': 0.2, 'G': 0.1}"
+normal,0.0,location,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,location,legacy,0.01,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.0,location,legacy,0.03,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.0,location,legacy,0.05,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.0,unified,S0,0.01,True,{}
+normal,0.0,unified,S0,0.03,True,{}
+normal,0.0,unified,S0,0.05,True,{}
+normal,0.0,unified,S1,0.01,True,{'N': 2.0}
+normal,0.0,unified,S1,0.03,True,{'N': 1.0}
+normal,0.0,unified,S1,0.05,True,{'N': 1.0}
+normal,0.0,unified,S2,0.01,True,{'R': 0.01}
+normal,0.0,unified,S2,0.03,True,{'R': 0.2}
+normal,0.0,unified,S2,0.05,True,{'R': 0.4}
+normal,0.0,unified,S3,0.01,True,{'I': 0.01}
+normal,0.0,unified,S3,0.03,True,{'I': 0.1}
+normal,0.0,unified,S3,0.05,True,{'I': 0.2}
+normal,0.0,unified,S4,0.01,True,{'G': 0.002}
+normal,0.0,unified,S4,0.03,True,{'G': 0.01}
+normal,0.0,unified,S4,0.05,True,{'G': 0.1}
+normal,0.0,unified,S5,0.01,True,"{'R': 0.05, 'I': 0.01}"
+normal,0.0,unified,S5,0.03,True,"{'R': 0.2, 'I': 0.2}"
+normal,0.0,unified,S5,0.05,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.0,unified,S6,0.01,True,"{'R': 0.05, 'G': 0.01}"
+normal,0.0,unified,S6,0.03,True,"{'R': 0.4, 'G': 0.05}"
+normal,0.0,unified,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.0,unified,S7,0.01,True,"{'R': 0.2, 'I': 0.05, 'G': 0.01}"
+normal,0.0,unified,S7,0.03,True,"{'R': 0.2, 'I': 0.2, 'G': 0.1}"
+normal,0.0,unified,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.0,unified,legacy,0.01,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.0,unified,legacy,0.03,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.0,unified,legacy,0.05,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.5,count,S0,0.01,True,{}
+normal,0.5,count,S0,0.03,True,{}
+normal,0.5,count,S0,0.05,True,{}
+normal,0.5,count,S1,0.01,True,{'N': 1.0}
+normal,0.5,count,S1,0.03,True,{'N': 1.0}
+normal,0.5,count,S1,0.05,True,{'N': 1.0}
+normal,0.5,count,S2,0.01,True,{'R': 0.1}
+normal,0.5,count,S2,0.03,True,{'R': 0.4}
+normal,0.5,count,S2,0.05,True,{'R': 0.4}
+normal,0.5,count,S3,0.01,True,{'I': 0.1}
+normal,0.5,count,S3,0.03,True,{'I': 0.2}
+normal,0.5,count,S3,0.05,True,{'I': 0.2}
+normal,0.5,count,S4,0.01,True,{'G': 0.1}
+normal,0.5,count,S4,0.03,True,{'G': 0.1}
+normal,0.5,count,S4,0.05,True,{'G': 0.1}
+normal,0.5,count,S5,0.01,True,"{'R': 0.2, 'I': 0.1}"
+normal,0.5,count,S5,0.03,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.5,count,S5,0.05,True,"{'R': 0.4, 'I': 0.2}"
+normal,0.5,count,S6,0.01,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,count,S6,0.03,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,count,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,count,S7,0.01,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,count,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,count,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,count,legacy,0.01,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,count,legacy,0.03,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,count,legacy,0.05,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,existence,S0,0.01,True,{}
+normal,0.5,existence,S0,0.03,True,{}
+normal,0.5,existence,S0,0.05,True,{}
+normal,0.5,existence,S1,0.01,True,{'N': 2.0}
+normal,0.5,existence,S1,0.03,True,{'N': 1.0}
+normal,0.5,existence,S1,0.05,True,{'N': 1.0}
+normal,0.5,existence,S2,0.01,True,{'R': 0.01}
+normal,0.5,existence,S2,0.03,True,{'R': 0.05}
+normal,0.5,existence,S2,0.05,True,{'R': 0.1}
+normal,0.5,existence,S3,0.01,True,{'I': 0.01}
+normal,0.5,existence,S3,0.03,True,{'I': 0.01}
+normal,0.5,existence,S3,0.05,True,{'I': 0.05}
+normal,0.5,existence,S4,0.01,True,{'G': 0.002}
+normal,0.5,existence,S4,0.03,True,{'G': 0.01}
+normal,0.5,existence,S4,0.05,True,{'G': 0.1}
+normal,0.5,existence,S5,0.01,True,"{'R': 0.05, 'I': 0.01}"
+normal,0.5,existence,S5,0.03,True,"{'R': 0.05, 'I': 0.05}"
+normal,0.5,existence,S5,0.05,True,"{'R': 0.1, 'I': 0.1}"
+normal,0.5,existence,S6,0.01,True,"{'R': 0.4, 'G': 0.002}"
+normal,0.5,existence,S6,0.03,True,"{'R': 0.2, 'G': 0.05}"
+normal,0.5,existence,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,existence,S7,0.01,True,"{'R': 0.4, 'I': 0.2, 'G': 0.002}"
+normal,0.5,existence,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.05}"
+normal,0.5,existence,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,existence,legacy,0.01,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,existence,legacy,0.03,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,existence,legacy,0.05,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,location,S0,0.01,True,{}
+normal,0.5,location,S0,0.03,True,{}
+normal,0.5,location,S0,0.05,True,{}
+normal,0.5,location,S1,0.01,True,{'N': 2.0}
+normal,0.5,location,S1,0.03,True,{'N': 1.0}
+normal,0.5,location,S1,0.05,True,{'N': 1.0}
+normal,0.5,location,S2,0.01,True,{'R': 0.05}
+normal,0.5,location,S2,0.03,True,{'R': 0.05}
+normal,0.5,location,S2,0.05,True,{'R': 0.1}
+normal,0.5,location,S3,0.01,True,{'I': 0.01}
+normal,0.5,location,S3,0.03,True,{'I': 0.05}
+normal,0.5,location,S3,0.05,True,{'I': 0.1}
+normal,0.5,location,S4,0.01,True,{'G': 0.01}
+normal,0.5,location,S4,0.03,True,{'G': 0.05}
+normal,0.5,location,S4,0.05,True,{'G': 0.1}
+normal,0.5,location,S5,0.01,True,"{'R': 0.05, 'I': 0.05}"
+normal,0.5,location,S5,0.03,True,"{'R': 0.2, 'I': 0.05}"
+normal,0.5,location,S5,0.05,True,"{'R': 0.2, 'I': 0.1}"
+normal,0.5,location,S6,0.01,True,"{'R': 0.4, 'G': 0.01}"
+normal,0.5,location,S6,0.03,True,"{'R': 0.4, 'G': 0.05}"
+normal,0.5,location,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,location,S7,0.01,True,"{'R': 0.2, 'I': 0.1, 'G': 0.05}"
+normal,0.5,location,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.05}"
+normal,0.5,location,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,location,legacy,0.01,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,location,legacy,0.03,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,location,legacy,0.05,True,"{'P': 0.01, 'C': 0.05}"
+normal,0.5,unified,S0,0.01,True,{}
+normal,0.5,unified,S0,0.03,True,{}
+normal,0.5,unified,S0,0.05,True,{}
+normal,0.5,unified,S1,0.01,True,{'N': 2.0}
+normal,0.5,unified,S1,0.03,True,{'N': 1.0}
+normal,0.5,unified,S1,0.05,True,{'N': 1.0}
+normal,0.5,unified,S2,0.01,True,{'R': 0.05}
+normal,0.5,unified,S2,0.03,True,{'R': 0.1}
+normal,0.5,unified,S2,0.05,True,{'R': 0.2}
+normal,0.5,unified,S3,0.01,True,{'I': 0.01}
+normal,0.5,unified,S3,0.03,True,{'I': 0.05}
+normal,0.5,unified,S3,0.05,True,{'I': 0.1}
+normal,0.5,unified,S4,0.01,True,{'G': 0.01}
+normal,0.5,unified,S4,0.03,True,{'G': 0.05}
+normal,0.5,unified,S4,0.05,True,{'G': 0.1}
+normal,0.5,unified,S5,0.01,True,"{'R': 0.05, 'I': 0.05}"
+normal,0.5,unified,S5,0.03,True,"{'R': 0.1, 'I': 0.1}"
+normal,0.5,unified,S5,0.05,True,"{'R': 0.2, 'I': 0.2}"
+normal,0.5,unified,S6,0.01,True,"{'R': 0.1, 'G': 0.1}"
+normal,0.5,unified,S6,0.03,True,"{'R': 0.2, 'G': 0.1}"
+normal,0.5,unified,S6,0.05,True,"{'R': 0.4, 'G': 0.1}"
+normal,0.5,unified,S7,0.01,True,"{'R': 0.1, 'I': 0.1, 'G': 0.1}"
+normal,0.5,unified,S7,0.03,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,unified,S7,0.05,True,"{'R': 0.4, 'I': 0.2, 'G': 0.1}"
+normal,0.5,unified,legacy,0.01,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.5,unified,legacy,0.03,True,"{'P': 0.01, 'C': 0.1}"
+normal,0.5,unified,legacy,0.05,True,"{'P': 0.01, 'C': 0.1}"

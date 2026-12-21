@@ -1,0 +1,40 @@
+{
+  "base": "a2d2eda",
+  "splits": [
+    "subject",
+    "video_only"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "lambda_rank": [
+    0,
+    0.5
+  ],
+  "window": 5,
+  "budgets": [
+    10,
+    20,
+    40
+  ],
+  "I_depth": 3,
+  "count_scale": 8,
+  "absolute_loss_tolerance": [
+    0.01,
+    0.03,
+    0.05
+  ],
+  "primary": 0.03,
+  "primary_threshold": "shared",
+  "bootstrap": {
+    "unit": "video",
+    "iterations": 1000,
+    "seed": 42
+  },
+  "grid": "stop.py grid",
+  "huber_delta": 0.1,
+  "calibration": "validation Platt, L2 C=1",
+  "ridge_alpha": 1
+}
