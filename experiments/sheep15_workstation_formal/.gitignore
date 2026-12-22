@@ -1,0 +1,6 @@
+local/
+*.log
+__pycache__/
+*.zip
+*.pt
+
