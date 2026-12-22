@@ -1,0 +1,88 @@
+{
+  "source": "83ea7c37b0191d4c3238d51fc58db3537fe04066",
+  "strategy": "tes_sampler_v2_math V2 / HJExtension",
+  "source_sha256": {
+    "check_models.py": "0c101bbccacaf373e1045492e2b59a37d29d77e9bf7fd27a9d76878add03fe8e",
+    "choose.py": "46c042d12cc63c94a3cbe9b63dc4c869975c24d2cb9dffa57988758d84f0cb8d",
+    "continue_run.py": "cd83a05af0c0f4725fc91c4cc6b2165fc95bd73dd877df11875de3efb2dabae4",
+    "diagnose.py": "54773ed18bbaa2028523c19ab8ed7501560cb740848a8d89d7b4e88cb0f2b986",
+    "evaluate.py": "3ff93c003fdc5100fe8ab470060967de7443bbf41ec819b4c90e0a00a6301b12",
+    "extract.py": "7873084ab18fcad91bd8352c6e29ccbbf35ee643eaa0aa4607025e4fbc72927a",
+    "global_activity.py": "9c2808849796edadaf8c282005d4280a8c24c1bfa3e54699b143ce00baa0dbca",
+    "local_activity.py": "ad0693105da85075a59eb1761c4250a65237ac78d85546ab364f753e2b4e981c",
+    "masked.py": "ee603699f8b73fcf1fa186c2e0f11d38c322e81e2157abbf2cdbb0ff06a6f22f",
+    "math_sampling.py": "3b481e2e39a4d90272999fbd84688cd9f333d8b7547a494d4c209d08789b1d50",
+    "package_results.py": "b219c11ca00d6552c5e64f34ba28c8ecaef212d7662386b73d74ed0460686b91",
+    "recover.py": "2ef067eaaa059a48e52ec94b2c19acc5050f63adecf28452ffa2ba6558fc7a64",
+    "tables.py": "a16c61b0156bfd76634e2517152659cde0ce78035752273750755f0a36c487e8",
+    "validate.py": "00fc37232c468f71eb6b1b0d8498de9ff55390067aff5f3941299342615d6a59",
+    "motion.json": "e375e6242b3e53810340eb6a535aa167b00b2fa9a47bbfa90812c55855297787",
+    "prompts.json": "2e39879ddc1753043199dea28f459cfafd2590950760c47a5b882c37eeb6647a",
+    "v2.json": "f75f082226ce6157a99dba14d0a400db1e1bc9993b31f1bf7e5c0de30a4557ae"
+  },
+  "setup": {
+    "setup_s": 4.237234400003217,
+    "device": "cuda",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "weight": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "clip_code": "c28fdadfc140ce89c525cd6c29c0dc71c462e8fa45315e6524f080a4dafcdf75",
+    "ffmpeg": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07",
+    "code": "7873084ab18fcad91bd8352c6e29ccbbf35ee643eaa0aa4607025e4fbc72927a",
+    "motion": "e375e6242b3e53810340eb6a535aa167b00b2fa9a47bbfa90812c55855297787",
+    "prompts": {
+      "running": "Sheep running",
+      "walking": "Sheep walking",
+      "eating": "Sheep eating at a feeding trough",
+      "resting": "Sheep resting or lying down",
+      "mounting": "One sheep mounting another sheep",
+      "following": "One sheep following another sheep",
+      "standing": "Sheep standing",
+      "lying": "Sheep lying down"
+    }
+  },
+  "seconds": 600,
+  "offset_s": 0,
+  "window_s": 5,
+  "step_s": 5,
+  "limits": [
+    12,
+    24,
+    48
+  ],
+  "main_limit": 24,
+  "short_s": 5,
+  "motion_hz": 5,
+  "clip_offsets": [
+    0.5,
+    2.5,
+    4.5
+  ],
+  "valid_min_motion_samples": 20,
+  "max_pts_gap_s": 0.2,
+  "feature_size": [
+    640,
+    360
+  ],
+  "tracking": "not run",
+  "network": "not trained",
+  "camera_order": [
+    "D01",
+    "D02",
+    "D03",
+    "D07",
+    "D15",
+    "D16"
+  ],
+  "planned_seeds": [
+    42,
+    43,
+    44
+  ],
+  "deterministic_sampling": true,
+  "bootstrap": {
+    "unit": "video",
+    "n": 5000,
+    "seed": 42
+  }
+}

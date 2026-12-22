@@ -1,0 +1,4 @@
+﻿video,task,event,start,end,left,right,boundary
+D15_20260912184209,walking,194,459.789,463.307,False,False,False
+D15_20260912184209,standing,197,2.982,600.0,False,False,True
+D15_20260912184209,eating,198,5.932,600.0,False,False,True

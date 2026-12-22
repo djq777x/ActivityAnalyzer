@@ -1,0 +1,11 @@
+checkpoint d5a921de4738ea7c76d24ba4e49d14e863b8f52bbc2ef529d02d03b1d6a71224 ['ultralytics.nn.modules.head RTDETRDecoder_AQQS']
+decoder declarations ['RTDETRDecoder']
+AQQS declared False
+behavior 4a9949862a374725683f398b6c6bc2eabf7520e624fd62bd5995a523cc70568e ['Feeding', 'Standing', 'Walking', 'Lying'] {'rgb': True, 'geometry': True, 'motion': True, 'reliability': True, 'gru': True, 'temporal_attention': True} (4, 128)
+ultralytics/cfg/models/rt-detr/rtdetr-p2-AQQS.yaml missing
+ultralytics/trackers/byte_tracker.py f05e309cad99793ee0ee06be96a49f7a5abcf0850f046eade0a7d73bf29133ea
+ultralytics/cfg/trackers/bytetrack.yaml 145a660a3ec4d31a4e75eed1f96df3515732ea12821c08a3f6ac29f52029fa92
+tes_sampler_behavior_integration/run_behavior_frozen.py False
+tes_sampler_behavior_integration/inference_protocol.json False
+tes_sampler_integration False
+This checks assets only. Verify preprocessing, imports and an actual forward pass before fine inference.

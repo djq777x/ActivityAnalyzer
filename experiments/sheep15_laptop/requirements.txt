@@ -1,0 +1,13 @@
+# Windows, Python 3.11.7; install torch and torchvision from the cu128 index.
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.0
+opencv-python==4.11.0.86
+openai-clip==1.0.1
+av==16.0.1
+pillow==10.2.0
+ftfy==6.3.1
+regex==2023.10.3
+tqdm==4.65.0

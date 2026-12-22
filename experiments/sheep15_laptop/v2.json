@@ -1,0 +1,6 @@
+{
+ "source_commit":"e035e531df9c397deb535f0ff259b1d2dc6ed153","tasks":["running","walking","eating","resting","mounting","following"],
+ "budgets":[0.05,0.1,0.2,0.4],"seeds":[42,123,2026],"seconds":5,"bins":10,"radius_s":15,"q_seed":0.9,"q_extend":0.6,
+ "eps":1e-12,"min_explore":0.2,"rounding":"half up","flat":"uniform","has_backbone_fraction":0.5,
+ "rank":"descending with chronological ties","OOF":"L4, held-out video only; keep archived query fallback","high_interval":"maximal consecutive runs >= linear q60; rest singleton"
+}
