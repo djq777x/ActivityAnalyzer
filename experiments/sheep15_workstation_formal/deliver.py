@@ -46,7 +46,8 @@ def timing(trace,raw):
  z=read('online_timing') if (H/'online_timing.csv').exists() else pd.DataFrame(columns=keys+['wall'])
  matrix=df.merge(z[keys+['wall']],on=keys,how='outer',validate='one_to_one')
  assert len(matrix)==2700
- matrix['status']=np.select([matrix.wall.notna(),matrix.pilot],['measured','pending_pilot'],default='pending_single_GPU')
+ interrupted=(matrix.video=='D03_20260910194114')&matrix.pilot&(matrix.method=='Full')
+ matrix['status']=np.select([matrix.wall.notna(),interrupted,matrix.pilot],['measured','interrupted_by_request','paused_by_request'],default='outside_requested_scope')
  save(matrix,'completion_matrix')
  if z.empty:return '尚无实测。'
  sampling=read('sampling')
@@ -70,6 +71,11 @@ def timing(trace,raw):
  save(z,'online_verified')
  good=z.groupby(keys[:-1]).filter(lambda m:len(m)==5)
  note=f'单 GPU，种子 42。已完成 {len(z)}/2700 组独立冷启动请求，首批完成 {matrix.loc[matrix.pilot,"wall"].count()}/30。逐项缺项见 completion_matrix.csv。与冻结离线轨迹完全同序 {sum(paths)}/{len(z)}，相同已选窗下聚合预测区间与建库结果完全一致 {int(z.equal_intervals.sum())}/{len(z)}。'
+ if len(z)==14 and matrix.loc[matrix.pilot,"wall"].count()==14:
+  note+='\n\n按要求暂停。D01 和 D02 各完成五种方法，D03 完成四种。D03 全扫描运行中停止，不纳入耗时或准确率。D07、D15、D16 未启动，其他预算及查询不在本次在线交付范围。原始逐题记录见 [online_timing.csv](online_timing.csv)，核验见 [online_verified.csv](online_verified.csv)。\n\n|机位|策略|精细窗|检测帧|行为调用|墙钟秒|强制有无判断正确|\n|---|---|---:|---:|---:|---:|---|\n'
+  for r in z.sort_values(['video','method']).itertuples():
+   note+=f"|{r.camera}|{r.method}|{r.used}|{int(r.frames)}|{int(r.behavior_calls)}|{r.wall:.2f}|{'是' if r.success else '否'}|\n"
+  note+='\n三个机位都跑完的四种稀疏方法可做同题比较。联合停止三题都只用了 12 窗，平均 155.31 秒，Uniform 为 164.73 秒。D01 上联合停止更慢且判断错误，D02、D03 上更快且两者都正确。没有证据支持跨机位稳定优势。\n\n![两组完整配对的单题实测](figures/online_24.png)\n'
  if good.empty:return note+' 暂无完整配对组。'
  rows=[]
  for (k,m),g in good.groupby(['k','method']):
