@@ -1,0 +1,6 @@
+# Large local caches and exploratory probes are not part of the uploaded results.
+frame_cache/
+frames/
+probe/
+__pycache__/
+*.pyc

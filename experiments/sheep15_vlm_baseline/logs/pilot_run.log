@@ -1,0 +1,32 @@
+total requests 1487 done 12 todo 1475 workers 8
+[50/1475] ok=47 ok_rate=0.940 elapsed=19s rate=2.57/s
+[100/1475] ok=94 ok_rate=0.940 elapsed=33s rate=3.04/s
+[150/1475] ok=141 ok_rate=0.940 elapsed=52s rate=2.86/s
+[200/1475] ok=190 ok_rate=0.950 elapsed=67s rate=3.01/s
+[250/1475] ok=237 ok_rate=0.948 elapsed=82s rate=3.04/s
+[300/1475] ok=286 ok_rate=0.953 elapsed=97s rate=3.08/s
+[350/1475] ok=334 ok_rate=0.954 elapsed=110s rate=3.20/s
+[400/1475] ok=381 ok_rate=0.953 elapsed=129s rate=3.10/s
+[450/1475] ok=431 ok_rate=0.958 elapsed=143s rate=3.15/s
+[500/1475] ok=479 ok_rate=0.958 elapsed=163s rate=3.06/s
+[550/1475] ok=527 ok_rate=0.958 elapsed=183s rate=3.01/s
+[600/1475] ok=574 ok_rate=0.957 elapsed=202s rate=2.97/s
+[650/1475] ok=621 ok_rate=0.955 elapsed=236s rate=2.75/s
+[700/1475] ok=667 ok_rate=0.953 elapsed=255s rate=2.74/s
+[750/1475] ok=716 ok_rate=0.955 elapsed=293s rate=2.56/s
+[800/1475] ok=764 ok_rate=0.955 elapsed=313s rate=2.55/s
+[850/1475] ok=813 ok_rate=0.956 elapsed=332s rate=2.56/s
+[900/1475] ok=862 ok_rate=0.958 elapsed=360s rate=2.50/s
+[950/1475] ok=911 ok_rate=0.959 elapsed=377s rate=2.52/s
+[1000/1475] ok=960 ok_rate=0.960 elapsed=407s rate=2.46/s
+[1050/1475] ok=1008 ok_rate=0.960 elapsed=423s rate=2.48/s
+[1100/1475] ok=1057 ok_rate=0.961 elapsed=439s rate=2.51/s
+[1150/1475] ok=1105 ok_rate=0.961 elapsed=464s rate=2.48/s
+[1200/1475] ok=1155 ok_rate=0.963 elapsed=481s rate=2.50/s
+[1250/1475] ok=1205 ok_rate=0.964 elapsed=510s rate=2.45/s
+[1300/1475] ok=1254 ok_rate=0.965 elapsed=526s rate=2.47/s
+[1350/1475] ok=1298 ok_rate=0.961 elapsed=544s rate=2.48/s
+[1400/1475] ok=1345 ok_rate=0.961 elapsed=567s rate=2.47/s
+[1450/1475] ok=1393 ok_rate=0.961 elapsed=584s rate=2.48/s
+[1475/1475] ok=1417 ok_rate=0.961 elapsed=593s rate=2.49/s
+finished

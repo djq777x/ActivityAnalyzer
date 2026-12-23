@@ -1,0 +1,29 @@
+predictions 420 task rows 1260
+ method budget  accuracy  count_mae  loc_f1_01  loc_f1_03  loc_f1_05  refusal_rate  overall_correct_completion
+  Dense   100%    0.7167     4.3500     0.3795     0.2315     0.1139        0.0333                      0.3000
+ TES-V2    10%    0.7167     5.0000     0.0859     0.0156     0.0000        0.0333                      0.3000
+ TES-V2    20%    0.7167     9.0000     0.1100     0.0287     0.0096        0.0333                      0.2944
+ TES-V2    40%    0.7333    17.6833     0.0930     0.0409     0.0099        0.0000                      0.2944
+Uniform    10%    0.7167     5.1833     0.0939     0.0078     0.0039        0.0500                      0.3167
+Uniform    20%    0.7000     9.3333     0.1090     0.0261     0.0095        0.0167                      0.2667
+Uniform    40%    0.7167    19.3167     0.0805     0.0264     0.0066        0.0333                      0.3000
+
+Existing agent:
+          method budget  accuracy  count_mae  loc_f1_01  loc_f1_03  loc_f1_05  overall_correct_completion
+   Existing-Full   100%    0.8000    75.6000     0.0514     0.0253     0.0114                      0.3611
+    Existing-TES    10%    0.8000     6.2833     0.0965     0.0060     0.0060                      0.3778
+    Existing-TES    20%    0.8000    13.2833     0.1124     0.0211     0.0035                      0.3778
+    Existing-TES    40%    0.7833    29.4000     0.0884     0.0292     0.0075                      0.3500
+Existing-Uniform    10%    0.8000     6.4333     0.0876     0.0121     0.0091                      0.3833
+Existing-Uniform    20%    0.8333    13.3833     0.1191     0.0259     0.0052                      0.4000
+Existing-Uniform    40%    0.7833    29.1833     0.0918     0.0312     0.0104                      0.3500
+
+Efficiency:
+ method budget  mean_windows  mean_frames  total_calls  mean_total_tokens  mean_model_latency_s
+  Dense   100%        119.87       359.60         1200          337697.07                128.04
+ TES-V2    10%         12.00        36.00          719           38321.28                 23.93
+ TES-V2    20%         24.00        72.00         1200           74732.85                 42.77
+ TES-V2    40%         48.00       144.00         1200          140659.80                 64.20
+Uniform    10%         12.00        36.00          720           38290.85                 24.02
+Uniform    20%         24.00        72.00         1200           74856.57                 43.16
+Uniform    40%         48.00       144.00         1200          140700.17                 64.32

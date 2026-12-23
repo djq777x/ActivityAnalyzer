@@ -1,0 +1,29 @@
+{
+  "total_calls": 7439,
+  "total_windows": 17272,
+  "total_frames": 51816,
+  "total_prompt_tokens": 50006344,
+  "total_completion_tokens": 709171,
+  "total_tokens": 50715515,
+  "total_model_latency_s": 23426.62,
+  "by_method": {
+    "Dense": {
+      "total_calls": 1200,
+      "total_frames": 21576,
+      "total_tokens": 20261824,
+      "total_model_latency_s": 7682.682999999999
+    },
+    "TES-V2": {
+      "total_calls": 3119,
+      "total_frames": 15120,
+      "total_tokens": 15222836,
+      "total_model_latency_s": 7854.188
+    },
+    "Uniform": {
+      "total_calls": 3120,
+      "total_frames": 15120,
+      "total_tokens": 15230855,
+      "total_model_latency_s": 7889.749
+    }
+  }
+}
