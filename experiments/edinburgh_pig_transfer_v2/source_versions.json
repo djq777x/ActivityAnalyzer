@@ -1,0 +1,14 @@
+{
+  "sheep15_workstation_formal/environment.py": "5d5bababf513f20664a7070fdff9cfc6b364b451ecd0c044acf89c6e4fdabff3",
+  "sheep15_workstation_formal/learn_sheep.py": "750d655df7f8d654f17d514523795967076280ab739bd33ab422a58b099808da",
+  "sheep15_workstation_formal/replay.py": "d35454c38579e8d73f39c8aaa77ca573713c69bb2e2be195f9bedff017301259",
+  "sheep15_workstation_formal/protocol.json": "c56ab1459077d2800faed52e0151d3f5f7e0a38203bde1afb8422a1675663285",
+  "sheep15_workstation_formal/thresholds.csv": "1382d5d972c92c8eb221334d20e5d1425e7b00a6ef9d955439e3a50f45e906bf",
+  "sheep15_workstation_formal/folds.csv": "58c65deedef366ae1bf1c0f0b3ec49dfc286aed79a740bdfa7856050449861d1",
+  "sheep15_workstation_formal/rig_all_steps.csv": "bc96b6e1093885c860c37455eec174bc0cd64d90ecf3e69f0431910f02ea98ff",
+  "teg_plannet_formal/src/teg_plannet.py": "3992482590e60a15290146384890530416763733617e05d1042221368faa90c5",
+  "sheep15_laptop/choose.py": "46c042d12cc63c94a3cbe9b63dc4c869975c24d2cb9dffa57988758d84f0cb8d",
+  "sheep15_laptop/math_sampling.py": "3b04845af1648743a2e6ad0bbd4fc3432d0db2bec4b4c697f6b0f994a1e9a915",
+  "sheep15_laptop/masked.py": "9bd5d974a401e1403b4bcfe170dd48d8335c813d57a990484d9efb024711ea96",
+  "sheep15_laptop/v2.json": "389b19d4d3eaa09991cfa175717a3b0ec248c94c61cbf6152c60cf22b8cb773b"
+}

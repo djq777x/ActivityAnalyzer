@@ -1,0 +1,19 @@
+{
+  "source_commit": "b018f290371e1be620bd816291ecef8f608ccf5e",
+  "target": "Edinburgh Pig Behavior Video Dataset",
+  "archive_source": "https://homepages.inf.ed.ac.uk/rbf/PIGDATA/",
+  "identity": ["source_recording_session", "clip_number"],
+  "time_source": "times.txt",
+  "manual_frame_to_raw": "3 * frameNumber",
+  "main_prediction_member": "behaviour_20.npy",
+  "prediction_duration_sensitivity": ["behaviour_15.npy", "behaviour_25.npy"],
+  "window_seconds": 5,
+  "budgets": [0.1, 0.2, 0.4],
+  "primary_budget": 0.2,
+  "event_tiou_thresholds": [0.1, 0.3, 0.5],
+  "source_seeds": [42, 43, 44],
+  "state_dimensions": 31,
+  "action_dimensions": 13,
+  "training_on_target": false,
+  "require_verified_predictions_for_formal_evaluation": true
+}
