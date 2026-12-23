@@ -1,0 +1,6 @@
+*.py text eol=lf
+protocol.json text eol=lf
+source_mapping.csv text eol=crlf
+*.gz binary
+*.pdf binary
+*.png binary

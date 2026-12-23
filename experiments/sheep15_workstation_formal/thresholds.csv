@@ -1,0 +1,1603 @@
+file,rule,scope,tol,thresholds,bridge
+D01_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_42_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D01_42_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D01_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D01_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D01_42_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D01_42_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",bridge10
+D01_42_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",bridge10
+D01_42_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,location,0.01,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,all,0.01,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,all,0.03,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,all,0.05,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,count,0.01,"{""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S4,count,0.03,"{""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S4,count,0.05,"{""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_42_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_42_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_42_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_42_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_42_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_42_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_42_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",bridge10
+D01_42_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_42_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_42_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D01_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D01_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D01_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D01_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D01_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D01_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D01_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D01_43_A2_TES_True,S2,count,0.01,"{""R"": 0.01}",bridge10
+D01_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D01_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D01_43_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",bridge10
+D01_43_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",bridge10
+D01_43_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",bridge10
+D01_43_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D01_43_A2_TES_True,S3,location,0.01,"{""I"": 0.01}",bridge10
+D01_43_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S4,location,0.01,"{""G"": 0.002}",bridge10
+D01_43_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,count,0.01,"{""R"": 0.01, ""I"": 0.01}",bridge10
+D01_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_43_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_43_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_43_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_43_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_43_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0}",bridge10
+D01_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D01_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_43_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_43_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0}",bridge10
+D01_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D01_43_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D01_44_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D01_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D01_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D01_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D01_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D01_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D01_44_A2_TES_True,S2,count,0.01,"{""R"": 0.05}",bridge10
+D01_44_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D01_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D01_44_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",bridge10
+D01_44_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",bridge10
+D01_44_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,location,0.01,"{""I"": 0.01}",bridge10
+D01_44_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,location,0.01,"{""G"": 0.01}",bridge10
+D01_44_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,count,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_44_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D01_44_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_44_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_44_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D01_44_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,count,0.01,"{""R"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,count,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.1}",bridge10
+D01_44_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.1}",bridge10
+D01_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D01_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D01_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_False,S7,all,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D02_42_A2_TES_True,S2,all,0.01,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S2,all,0.03,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S2,all,0.05,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",bridge10
+D02_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",bridge10
+D02_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",bridge10
+D02_42_A2_TES_True,S2,count,0.01,"{""R"": 0.05}",bridge10
+D02_42_A2_TES_True,S2,count,0.03,"{""R"": 0.05}",bridge10
+D02_42_A2_TES_True,S2,count,0.05,"{""R"": 0.05}",bridge10
+D02_42_A2_TES_True,S2,location,0.01,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S2,location,0.03,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S2,location,0.05,"{""R"": 0.2}",bridge10
+D02_42_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,location,0.01,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S4,count,0.01,"{""G"": 0.01}",bridge10
+D02_42_A2_TES_True,S4,count,0.03,"{""G"": 0.01}",bridge10
+D02_42_A2_TES_True,S4,count,0.05,"{""G"": 0.01}",bridge10
+D02_42_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D02_42_A2_TES_True,S5,all,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,all,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,all,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,count,0.01,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,count,0.03,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,count,0.05,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,location,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,location,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S5,location,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,all,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,all,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,all,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,count,0.01,"{""R"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S6,count,0.03,"{""R"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S6,count,0.05,"{""R"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S6,location,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,location,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S6,location,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,all,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,all,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,all,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,count,0.01,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S7,count,0.03,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S7,count,0.05,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.002}",bridge10
+D02_42_A2_TES_True,S7,location,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,location,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_TES_True,S7,location,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",loss
+D02_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D02_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D02_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,count,0.01,"{""R"": 0.05}",bridge10
+D02_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D02_43_A2_TES_True,S2,location,0.01,"{""R"": 0.2}",bridge10
+D02_43_A2_TES_True,S2,location,0.03,"{""R"": 0.2}",bridge10
+D02_43_A2_TES_True,S2,location,0.05,"{""R"": 0.2}",bridge10
+D02_43_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,location,0.01,"{""I"": 0.001}",bridge10
+D02_43_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S4,location,0.01,{},bridge10
+D02_43_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,count,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D02_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,location,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,location,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S5,location,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,count,0.01,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S6,location,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,location,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S6,location,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,count,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A2_TES_True,S7,location,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,location,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_TES_True,S7,location,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D02_43_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D02_44_A2_TES_True,S2,all,0.01,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D02_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D02_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,count,0.01,"{""R"": 0.05}",bridge10
+D02_44_A2_TES_True,S2,count,0.03,"{""R"": 0.05}",bridge10
+D02_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D02_44_A2_TES_True,S2,location,0.01,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,location,0.03,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S2,location,0.05,"{""R"": 0.2}",bridge10
+D02_44_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,location,0.01,"{""I"": 0.001}",bridge10
+D02_44_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,count,0.01,"{""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S4,count,0.03,"{""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S4,count,0.05,"{""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S4,location,0.01,{},bridge10
+D02_44_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S5,all,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,count,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D02_44_A2_TES_True,S5,count,0.03,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D02_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,location,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,location,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S5,location,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D02_44_A2_TES_True,S6,all,0.01,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,count,0.01,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S6,count,0.03,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S6,location,0.01,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,location,0.03,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S6,location,0.05,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,all,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,count,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S7,count,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_44_A2_TES_True,S7,location,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,location,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_TES_True,S7,location,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D02_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D02_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D02_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge5
+D03_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D03_42_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",loss
+D03_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",loss
+D03_42_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",loss
+D03_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",loss
+D03_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",loss
+D03_42_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,location,0.01,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,location,0.03,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S2,location,0.05,"{""R"": 0.4}",loss
+D03_42_A2_TES_True,S3,all,0.01,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,all,0.03,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,all,0.05,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,count,0.01,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,count,0.03,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,count,0.05,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,location,0.01,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",loss
+D03_42_A2_TES_True,S4,all,0.01,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S4,all,0.03,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S4,all,0.05,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,count,0.01,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,count,0.03,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,count,0.05,"{""G"": 0.01}",loss
+D03_42_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",loss
+D03_42_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,location,0.01,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,location,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S5,location,0.05,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S6,location,0.01,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S6,location,0.03,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S6,location,0.05,"{""R"": 0.4, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.01}",loss
+D03_42_A2_TES_True,S7,location,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,location,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_TES_True,S7,location,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D03_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D03_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D03_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D03_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",bridge10
+D03_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",bridge10
+D03_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",bridge10
+D03_43_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,location,0.01,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,location,0.03,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S2,location,0.05,"{""R"": 0.4}",bridge10
+D03_43_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S3,location,0.01,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S3,location,0.03,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S3,location,0.05,"{""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,all,0.01,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,all,0.03,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,all,0.05,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,count,0.01,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,count,0.03,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,count,0.05,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D03_43_A2_TES_True,S5,location,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,location,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S5,location,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,location,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,location,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S6,location,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,location,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,location,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_TES_True,S7,location,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",bridge10
+D03_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_43_P6_TES_True,S4,all,0.03,"{""G"": 0.05}",bridge10
+D03_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D03_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D03_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D03_44_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D03_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D03_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D03_44_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,location,0.01,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,location,0.03,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S2,location,0.05,"{""R"": 0.4}",bridge10
+D03_44_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge10
+D03_44_A2_TES_True,S4,all,0.01,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,all,0.03,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,all,0.05,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,count,0.01,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,count,0.03,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,count,0.05,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,location,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,location,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S5,location,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,location,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,location,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S6,location,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,location,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,location,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_TES_True,S7,location,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D03_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D03_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D07_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D07_42_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge10
+D07_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge5
+D07_42_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge5
+D07_42_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge5
+D07_42_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge5
+D07_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",bridge5
+D07_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",bridge5
+D07_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",bridge5
+D07_42_A2_TES_True,S2,count,0.01,"{""R"": 0.01}",bridge5
+D07_42_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge5
+D07_42_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge5
+D07_42_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",bridge5
+D07_42_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",bridge5
+D07_42_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",bridge5
+D07_42_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.01}",bridge5
+D07_42_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.1}",bridge5
+D07_42_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.05}",bridge5
+D07_42_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.05, ""G"": 0}",bridge5
+D07_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D07_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D07_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge5
+D07_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D07_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D07_43_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",bridge10
+D07_43_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",bridge10
+D07_43_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",bridge10
+D07_43_A2_TES_True,S3,all,0.01,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,all,0.03,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,all,0.05,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S3,count,0.01,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,count,0.03,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,count,0.05,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,location,0.01,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,location,0.03,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S3,location,0.05,"{""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D07_43_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_43_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D07_43_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D07_43_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",bridge10
+D07_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0.01}",bridge10
+D07_43_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0.01}",bridge10
+D07_43_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0.01}",bridge10
+D07_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_43_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_43_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D07_43_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D07_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge5
+D07_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D07_44_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D07_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D07_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D07_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S2,count,0.01,"{""R"": 0.05}",bridge10
+D07_44_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D07_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D07_44_A2_TES_True,S2,location,0.01,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S2,location,0.03,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S2,location,0.05,"{""R"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,all,0.01,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,all,0.03,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,all,0.05,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S3,count,0.01,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,count,0.03,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,count,0.05,"{""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge10
+D07_44_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge10
+D07_44_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D07_44_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.2}",bridge10
+D07_44_A2_TES_True,S5,location,0.01,"{""R"": 0.2, ""I"": 0.01}",bridge10
+D07_44_A2_TES_True,S5,location,0.03,"{""R"": 0.2, ""I"": 0.01}",bridge10
+D07_44_A2_TES_True,S5,location,0.05,"{""R"": 0.2, ""I"": 0.01}",bridge10
+D07_44_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S6,location,0.01,"{""R"": 0.2, ""G"": 0.01}",bridge10
+D07_44_A2_TES_True,S6,location,0.03,"{""R"": 0.2, ""G"": 0.01}",bridge10
+D07_44_A2_TES_True,S6,location,0.05,"{""R"": 0.2, ""G"": 0.01}",bridge10
+D07_44_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",bridge10
+D07_44_A2_TES_True,S7,location,0.01,"{""R"": 0.2, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_44_A2_TES_True,S7,location,0.03,"{""R"": 0.2, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_44_A2_TES_True,S7,location,0.05,"{""R"": 0.2, ""I"": 0.01, ""G"": 0.01}",bridge10
+D07_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",bridge5
+D07_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.1}",loss
+D07_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D15_42_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",bridge10
+D15_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",bridge10
+D15_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",bridge10
+D15_42_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D15_42_A2_TES_True,S2,location,0.01,"{""R"": 0.01}",bridge10
+D15_42_A2_TES_True,S2,location,0.03,"{""R"": 0.01}",bridge10
+D15_42_A2_TES_True,S2,location,0.05,"{""R"": 0.01}",bridge10
+D15_42_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D15_42_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_42_A2_TES_True,S5,location,0.01,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_42_A2_TES_True,S5,location,0.03,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_42_A2_TES_True,S5,location,0.05,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_42_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S6,location,0.01,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S6,location,0.03,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S6,location,0.05,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_42_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,location,0.01,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,location,0.03,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_42_A2_TES_True,S7,location,0.05,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge5
+D15_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.1}",bridge10
+D15_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D15_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.05}",bridge10
+D15_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.05}",bridge10
+D15_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.05}",bridge10
+D15_43_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D15_43_A2_TES_True,S2,location,0.01,"{""R"": 0.01}",bridge10
+D15_43_A2_TES_True,S2,location,0.03,"{""R"": 0.01}",bridge10
+D15_43_A2_TES_True,S2,location,0.05,"{""R"": 0.01}",bridge10
+D15_43_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge10
+D15_43_A2_TES_True,S4,all,0.01,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,all,0.03,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,all,0.05,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,count,0.01,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,count,0.03,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,count,0.05,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,location,0.01,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,location,0.03,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S4,location,0.05,"{""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.05, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_A2_TES_True,S5,location,0.01,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_43_A2_TES_True,S5,location,0.03,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_43_A2_TES_True,S5,location,0.05,"{""R"": 0.01, ""I"": 0.001}",bridge10
+D15_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S6,location,0.01,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_43_A2_TES_True,S6,location,0.03,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_43_A2_TES_True,S6,location,0.05,"{""R"": 0.01, ""G"": 0}",bridge10
+D15_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.05, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A2_TES_True,S7,location,0.01,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_43_A2_TES_True,S7,location,0.03,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_43_A2_TES_True,S7,location,0.05,"{""R"": 0.01, ""I"": 0.001, ""G"": 0}",bridge10
+D15_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_43_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",bridge10
+D15_44_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.1}",bridge10
+D15_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.1}",bridge10
+D15_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.1}",bridge10
+D15_44_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,location,0.01,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,location,0.03,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S2,location,0.05,"{""R"": 0.4}",bridge10
+D15_44_A2_TES_True,S3,all,0.01,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,all,0.03,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,all,0.05,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S3,count,0.01,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,count,0.03,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,count,0.05,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,location,0.01,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,location,0.03,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S3,location,0.05,"{""I"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",bridge10
+D15_44_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.1, ""I"": 0.05}",bridge10
+D15_44_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S5,location,0.01,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S5,location,0.03,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S5,location,0.05,"{""R"": 0.4, ""I"": 0.01}",bridge10
+D15_44_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.1, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S6,location,0.01,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,location,0.03,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S6,location,0.05,"{""R"": 0.4, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.1, ""I"": 0.05, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.01}",bridge10
+D15_44_A2_TES_True,S7,location,0.01,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,location,0.03,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.05}",bridge10
+D15_44_A2_TES_True,S7,location,0.05,"{""R"": 0.4, ""I"": 0.01, ""G"": 0.05}",bridge10
+D15_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",bridge10
+D15_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.05}",bridge10
+D15_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",bridge10
+D16_42_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_42_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S1,all,0.01,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,all,0.03,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,all,0.05,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,existence,0.01,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,existence,0.03,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,existence,0.05,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,count,0.01,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,count,0.03,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,count,0.05,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,location,0.01,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,location,0.03,"{""N"": 1}",loss
+D16_42_A2_TES_True,S1,location,0.05,"{""N"": 1}",loss
+D16_42_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,existence,0.01,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,existence,0.03,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,existence,0.05,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",loss
+D16_42_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",loss
+D16_42_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",loss
+D16_42_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",loss
+D16_42_A2_TES_True,S3,all,0.01,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,all,0.03,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,all,0.05,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",loss
+D16_42_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",loss
+D16_42_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",loss
+D16_42_A2_TES_True,S3,count,0.01,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,count,0.03,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,count,0.05,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,location,0.01,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,location,0.03,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S3,location,0.05,"{""I"": 0.2}",loss
+D16_42_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",loss
+D16_42_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",loss
+D16_42_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",loss
+D16_42_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",loss
+D16_42_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,existence,0.01,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_42_A2_TES_True,S5,existence,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_42_A2_TES_True,S5,existence,0.05,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_42_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.001}",loss
+D16_42_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.001}",loss
+D16_42_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.001}",loss
+D16_42_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,existence,0.01,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S6,existence,0.03,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S6,existence,0.05,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0.01}",loss
+D16_42_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0.01}",loss
+D16_42_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0.01}",loss
+D16_42_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,existence,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S7,existence,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S7,existence,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_42_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_42_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.001, ""G"": 0.01}",loss
+D16_42_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.001, ""G"": 0.01}",loss
+D16_42_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.001, ""G"": 0.01}",loss
+D16_42_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_42_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_42_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_43_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_43_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.2, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S1,all,0.01,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,all,0.03,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,all,0.05,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,existence,0.01,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,existence,0.03,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,existence,0.05,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,count,0.01,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,count,0.03,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,count,0.05,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,location,0.01,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,location,0.03,"{""N"": 1}",loss
+D16_43_A2_TES_True,S1,location,0.05,"{""N"": 1}",loss
+D16_43_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,existence,0.01,"{""R"": 0.2}",loss
+D16_43_A2_TES_True,S2,existence,0.03,"{""R"": 0.2}",loss
+D16_43_A2_TES_True,S2,existence,0.05,"{""R"": 0.2}",loss
+D16_43_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",loss
+D16_43_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",loss
+D16_43_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",loss
+D16_43_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",loss
+D16_43_A2_TES_True,S3,all,0.01,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,all,0.03,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,all,0.05,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",loss
+D16_43_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",loss
+D16_43_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",loss
+D16_43_A2_TES_True,S3,count,0.01,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,count,0.03,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,count,0.05,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,location,0.01,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,location,0.03,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S3,location,0.05,"{""I"": 0.2}",loss
+D16_43_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",loss
+D16_43_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",loss
+D16_43_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",loss
+D16_43_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",loss
+D16_43_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,existence,0.01,"{""R"": 0.2, ""I"": 0.05}",loss
+D16_43_A2_TES_True,S5,existence,0.03,"{""R"": 0.2, ""I"": 0.05}",loss
+D16_43_A2_TES_True,S5,existence,0.05,"{""R"": 0.2, ""I"": 0.05}",loss
+D16_43_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_43_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_43_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_43_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,existence,0.01,"{""R"": 0.2, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S6,existence,0.03,"{""R"": 0.2, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S6,existence,0.05,"{""R"": 0.2, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,existence,0.01,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,existence,0.03,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,existence,0.05,"{""R"": 0.2, ""I"": 0.05, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_43_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_43_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_43_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.05}",loss
+D16_43_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_43_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_44_A1_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_44_A2_TES_False,S7,all,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S1,all,0.01,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,all,0.03,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,all,0.05,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,existence,0.01,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,existence,0.03,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,existence,0.05,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,count,0.01,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,count,0.03,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,count,0.05,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,location,0.01,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,location,0.03,"{""N"": 1}",loss
+D16_44_A2_TES_True,S1,location,0.05,"{""N"": 1}",loss
+D16_44_A2_TES_True,S2,all,0.01,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,all,0.03,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,all,0.05,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,existence,0.01,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,existence,0.03,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,existence,0.05,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,count,0.01,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,count,0.03,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,count,0.05,"{""R"": 0.4}",loss
+D16_44_A2_TES_True,S2,location,0.01,"{""R"": 0.05}",loss
+D16_44_A2_TES_True,S2,location,0.03,"{""R"": 0.05}",loss
+D16_44_A2_TES_True,S2,location,0.05,"{""R"": 0.05}",loss
+D16_44_A2_TES_True,S3,all,0.01,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,all,0.03,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,all,0.05,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,existence,0.01,"{""I"": 0.05}",loss
+D16_44_A2_TES_True,S3,existence,0.03,"{""I"": 0.05}",loss
+D16_44_A2_TES_True,S3,existence,0.05,"{""I"": 0.05}",loss
+D16_44_A2_TES_True,S3,count,0.01,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,count,0.03,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,count,0.05,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,location,0.01,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,location,0.03,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S3,location,0.05,"{""I"": 0.2}",loss
+D16_44_A2_TES_True,S4,all,0.01,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,all,0.05,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,existence,0.01,"{""G"": 0.05}",loss
+D16_44_A2_TES_True,S4,existence,0.03,"{""G"": 0.05}",loss
+D16_44_A2_TES_True,S4,existence,0.05,"{""G"": 0.05}",loss
+D16_44_A2_TES_True,S4,count,0.01,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,count,0.03,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,count,0.05,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,location,0.01,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,location,0.03,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S4,location,0.05,"{""G"": 0.1}",loss
+D16_44_A2_TES_True,S5,all,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,all,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,existence,0.01,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_44_A2_TES_True,S5,existence,0.03,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_44_A2_TES_True,S5,existence,0.05,"{""R"": 0.4, ""I"": 0.05}",loss
+D16_44_A2_TES_True,S5,count,0.01,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,count,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,count,0.05,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_A2_TES_True,S5,location,0.01,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_44_A2_TES_True,S5,location,0.03,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_44_A2_TES_True,S5,location,0.05,"{""R"": 0.05, ""I"": 0.01}",loss
+D16_44_A2_TES_True,S6,all,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,all,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,all,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,existence,0.01,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S6,existence,0.03,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S6,existence,0.05,"{""R"": 0.4, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S6,count,0.01,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,count,0.03,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,count,0.05,"{""R"": 0.4, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S6,location,0.01,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S6,location,0.03,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S6,location,0.05,"{""R"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,all,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,all,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,existence,0.01,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,existence,0.03,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,existence,0.05,"{""R"": 0.4, ""I"": 0.05, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,count,0.01,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,count,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,count,0.05,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A2_TES_True,S7,location,0.01,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,location,0.03,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_44_A2_TES_True,S7,location,0.05,"{""R"": 0.05, ""I"": 0.01, ""G"": 0.05}",loss
+D16_44_A2_Uniform_True,S7,all,0.03,"{""R"": 0.4, ""I"": 0.1, ""G"": 0.1}",loss
+D16_44_A5_TES_True,S5,all,0.03,"{""R"": 0.4, ""I"": 0.2}",loss
+D16_44_P6_TES_True,S4,all,0.03,"{""G"": 0.1}",loss
