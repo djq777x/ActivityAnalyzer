@@ -11,7 +11,7 @@ def single(v,q,mode):
    clip=cheap.setup();meta=cheap.scan(path0,clip)
    u=np.load(Path(tmp)/(v+'.npz'))
    np.savez(z,G=u['G'],L=u['L'],clip=u['clip'],info=json.dumps(dict(motion=meta['motion_s'],clip=meta['clip_s'],scan=meta['total_s'],setup=tick()-begin-meta['total_s'])))
-   del clip
+   u.close();del clip
  if mode=='Uniform':
   data=(np.zeros(120),np.zeros(120),np.zeros((120,8)));cost=dict(clip=0,motion=0,scan=0,setup=0)
  else:
