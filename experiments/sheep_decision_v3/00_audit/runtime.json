@@ -1,0 +1,42 @@
+{
+  "python": "3.10.20",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "cuda": "12.1",
+  "driver": "572.70",
+  "deps": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "torch": "2.5.1+cu121",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "opencv-python": "4.11.0.86"
+  },
+  "hashes": {
+    "best.pt": "d5a921de4738ea7c76d24ba4e49d14e863b8f52bbc2ef529d02d03b1d6a71224",
+    "best_model.pt": "4a9949862a374725683f398b6c6bc2eabf7520e624fd62bd5995a523cc70568e",
+    "01_detect_track.py": "64a5b8374ea8d315f5b30e18d69ab9475c1ff3e22ecbfda7e4ce0def486c864d",
+    "02_build_multimodal_features.py": "97951a3b7daf1c0169a32257cfe725745fa340a34761b34d11ba8227a8baec46",
+    "03_label_behavior_windows.py": "3e8be222606153c4737a1f89aca0dbe2999ec2873c81210c52d1afaccc1d7751",
+    "04_train_RA_TMFNet_ablation.py": "170a7167625c441ce2556894c52e8c0cac9d017f9d7886c25dd77e91a4cd581a",
+    "head.py": "c9dce80a2d1443bf2912b9f16e6a3c31a2a5741fb158a12135bcc47ea9f8e2c2",
+    "rtdetr-p2-AQQS.yaml": "12e571e632d4139763e4b8c5374e8dbd863fc0f5a80434ae29d7059609a34ce6",
+    "bytetrack.yaml": "145a660a3ec4d31a4e75eed1f96df3515732ea12821c08a3f6ac29f52029fa92",
+    "byte_tracker.py": "f05e309cad99793ee0ee06be96a49f7a5abcf0850f046eade0a7d73bf29133ea",
+    "feature_standardization.json": "e8262955e954c6bab37e94b43b55c58f8f6303f7ac1c3d9ff5616c885c854c8f",
+    "run_behavior_frozen.py": "c4eb199b6a37d32fe0251fb41ccccef8f83cc696328991380905c5abe6196ea1",
+    "live_tool.py": "b889c14d27964c161a4ab3f1eadd02ff9c17847697a2249b8c83e1da19a12b27",
+    "sheep_project(16).json": "a31881422523cd24efc3757e841f8474fbfe624c664f0d05beb37dfbffbf584a",
+    "ViT-B-32.pt": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "ffmpeg.exe": "1a65d5b0b10d8d9a81d2824a3538046a40ed3607c906b335a166add87613f705",
+    "protocol.json": "c56ab1459077d2800faed52e0151d3f5f7e0a38203bde1afb8422a1675663285",
+    "vision.py": "a8752c65249b16fb6c8e5cee4936b66991e72682fc26ba9bdb38988196375ecd",
+    "cheap.py": "1b83d3db4370bf9798be4b585afb222241d2a11ec327d2c040a2158ba9b586e3",
+    "source_mapping.csv": "14b25dc15e383f2dd7eb6f691f5156b56e389b435d25749469577d2d6f0a6560",
+    "v2.json": "389b19d4d3eaa09991cfa175717a3b0ec248c94c61cbf6152c60cf22b8cb773b",
+    "motion.json": "46b65b09d532b37df60a090a78aad7cc16c9588ac429f23547a99cfb01ac2637",
+    "prompts.json": "4b39ec3f548e0e9ae388b3e1e63e61bf20088bb65930911a17fd31760830616e",
+    "choose.py": "46c042d12cc63c94a3cbe9b63dc4c869975c24d2cb9dffa57988758d84f0cb8d",
+    "math_sampling.py": "3b04845af1648743a2e6ad0bbd4fc3432d0db2bec4b4c697f6b0f994a1e9a915",
+    "masked.py": "9bd5d974a401e1403b4bcfe170dd48d8335c813d57a990484d9efb024711ea96"
+  }
+}

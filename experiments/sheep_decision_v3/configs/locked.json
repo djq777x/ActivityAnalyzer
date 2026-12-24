@@ -1,0 +1,36 @@
+{
+  "base": "b018f290371e1be620bd816291ecef8f608ccf5e",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "tasks": [
+    "existence",
+    "count",
+    "location",
+    "retrieval"
+  ],
+  "retrieval": "one highest mean-confidence observed positive segment, at most first 5 seconds; cover >= 0.5 of min(5,gt duration) and >= 0.5 of returned duration; sensitivity .25 .75; no target => no positive reward",
+  "unknown": "no classification or unobserved",
+  "gap": [
+    0.1,
+    0.2,
+    0.5,
+    1,
+    2,
+    3,
+    5
+  ],
+  "on": 0.7,
+  "off": 0.45,
+  "select": "validation mean F1@.3 minus .01 MAE",
+  "training": "one path per train video class budget, shared tree supervision at initial and middle, width 3 depth 3",
+  "online": "D01 first walking and D02 first eating, retrieval K12 seed42",
+  "status": "exploratory, historical Sheep15 metrics and annotations previously inspected"
+}
