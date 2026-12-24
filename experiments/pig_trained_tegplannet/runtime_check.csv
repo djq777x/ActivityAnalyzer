@@ -1,0 +1,8 @@
+policy,same_windows,same_count,same_frames
+B0,True,True,True
+B1,True,True,True
+B2,True,True,True
+B3,True,True,True
+B4,True,True,True
+B4_R,True,True,True
+B4_RIG,True,True,True
