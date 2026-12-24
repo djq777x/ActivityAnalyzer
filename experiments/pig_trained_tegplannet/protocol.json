@@ -1,0 +1,31 @@
+{
+  "train": {
+    "imgsz": 640,
+    "batch": 8,
+    "optimizer": "auto",
+    "patience": 15,
+    "amp": true,
+    "seed": 42,
+    "device": 0
+  },
+  "epochs": 50,
+  "targets": [
+    "eat",
+    "standing",
+    "walk",
+    "lying"
+  ],
+  "val_macro_f1": 0.6,
+  "val_macro_event_f1_03": 0.5,
+  "confidence": 0.25,
+  "window_s": 5,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "source": "D01_42_A2",
+  "test_session": "2019-12-02",
+  "val_session": "2019-11-05"
+}

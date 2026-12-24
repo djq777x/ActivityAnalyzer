@@ -1,0 +1,8 @@
+{
+  "seconds": 16.052093744277954,
+  "torch": "2.5.1+cu121",
+  "ultralytics": "8.4.22",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "peak_MB": 1059.42784,
+  "best_sha": "f2815578fd3e4128645d34d3137874ed8fa4e06d6501f858c6a610fbf169578f"
+}
