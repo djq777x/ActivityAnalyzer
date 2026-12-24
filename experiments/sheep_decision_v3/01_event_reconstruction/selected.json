@@ -1,0 +1,230 @@
+{
+  "D01": {
+    "eating": {
+      "val": "D02",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "standing": {
+      "val": "D02",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "walking": {
+      "val": "D02",
+      "rule": [
+        1,
+        3,
+        1
+      ],
+      "choice": "combo_3"
+    },
+    "lying": {
+      "val": "D02",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    }
+  },
+  "D02": {
+    "eating": {
+      "val": "D03",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "standing": {
+      "val": "D03",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "walking": {
+      "val": "D03",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "lying": {
+      "val": "D03",
+      "rule": [
+        1,
+        0,
+        0
+      ],
+      "choice": "E1"
+    }
+  },
+  "D03": {
+    "eating": {
+      "val": "D07",
+      "rule": [
+        1,
+        3,
+        1
+      ],
+      "choice": "combo_3"
+    },
+    "standing": {
+      "val": "D07",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "walking": {
+      "val": "D07",
+      "rule": [
+        1,
+        3,
+        1
+      ],
+      "choice": "combo_3"
+    },
+    "lying": {
+      "val": "D07",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    }
+  },
+  "D07": {
+    "eating": {
+      "val": "D15",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "standing": {
+      "val": "D15",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "walking": {
+      "val": "D15",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "lying": {
+      "val": "D15",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    }
+  },
+  "D15": {
+    "eating": {
+      "val": "D16",
+      "rule": [
+        1,
+        3,
+        0
+      ],
+      "choice": "E2_3"
+    },
+    "standing": {
+      "val": "D16",
+      "rule": [
+        1,
+        5,
+        0
+      ],
+      "choice": "E2_5"
+    },
+    "walking": {
+      "val": "D16",
+      "rule": [
+        1,
+        2,
+        0
+      ],
+      "choice": "E2_2"
+    },
+    "lying": {
+      "val": "D16",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    }
+  },
+  "D16": {
+    "eating": {
+      "val": "D01",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "standing": {
+      "val": "D01",
+      "rule": [
+        1,
+        5,
+        1
+      ],
+      "choice": "combo_5"
+    },
+    "walking": {
+      "val": "D01",
+      "rule": [
+        1,
+        3,
+        0
+      ],
+      "choice": "E2_3"
+    },
+    "lying": {
+      "val": "D01",
+      "rule": [
+        1,
+        0,
+        0
+      ],
+      "choice": "E1"
+    }
+  }
+}
