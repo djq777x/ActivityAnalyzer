@@ -1,9 +1,9 @@
-00_audit 完成阶段计算
-01_event_reconstruction 完成阶段计算
-02_sampling_perception 完成阶段计算
-03_action_space 完成阶段计算
-04_perception_gap 完成阶段计算
-05_supervision 完成阶段计算
-06_lightweight_network 完成阶段计算
-07_llm_planner 完成阶段计算
-08_final_comparison 完成阶段计算
+00_audit 已运行，适用限制见 FINAL_REPORT.md
+01_event_reconstruction 已运行，适用限制见 FINAL_REPORT.md
+02_sampling_perception 已运行，适用限制见 FINAL_REPORT.md
+03_action_space 已运行，适用限制见 FINAL_REPORT.md
+04_perception_gap 已运行，适用限制见 FINAL_REPORT.md
+05_supervision 已运行，适用限制见 FINAL_REPORT.md
+06_lightweight_network 已运行，适用限制见 FINAL_REPORT.md
+07_llm_planner 仅接口与阻塞记录，未执行大模型对照
+08_final_comparison 已运行，适用限制见 FINAL_REPORT.md

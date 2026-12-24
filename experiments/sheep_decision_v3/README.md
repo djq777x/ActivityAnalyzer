@@ -13,7 +13,7 @@ $env:OMP_NUM_THREADS="1"
 $env:MKL_THREADING_LAYER="SEQUENTIAL"
 $env:PYTHONUTF8="1"
 New-Item -ItemType Directory -Force private, figures
-foreach ($script in 'core','reconstruct','attribution','sim','depth','roll','labels','train','ablate','local_llm','compare','checks_extra','supplement','verify_v3','live','plots') {
+foreach ($script in 'core','reconstruct','attribution','sim','depth','roll','labels','train','ablate','local_llm','compare','checks_extra','supplement','verify_v3','final_checks','live','plots','finish') {
     python -B -u -X utf8 "src/$script.py"
     if ($LASTEXITCODE -ne 0) {throw $script}
 }
