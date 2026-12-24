@@ -1,0 +1,26 @@
+{
+  "model_names": {
+    "0": "Lying",
+    "1": "Sleeping",
+    "2": "Investigating",
+    "3": "Eating",
+    "4": "Walking",
+    "5": "Moutend"
+  },
+  "prescreen_evaluation": {
+    "Lying": "lying",
+    "Sleeping": "sleep",
+    "Investigating": "investigating",
+    "Eating": "eat",
+    "Walking": "walk"
+  },
+  "excluded": {
+    "Moutend": "No visible mount positives in these 12 clips, exact behavioral equivalence remains unverified."
+  },
+  "frozen_source_category_overlap": [
+    "lying",
+    "eat",
+    "walk"
+  ],
+  "conditional_formal_categories": []
+}

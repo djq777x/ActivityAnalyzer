@@ -1,0 +1,23 @@
+stage: perception_only
+model:
+  project: MuhammmadUsmanz/Pig-Behavior-Recognition
+  revision: 4f2412465e490f771d1b3c86c8a93f68cd7f5e62
+  weights_sha256: 52ac9dc5312efcb62dc17beefaecd98b30f7f6d38130445a8196395308fdee66
+  retrained: false
+  imgsz: 640
+  confidence: 0.25
+  ap_candidate_confidence: 0.001
+  nms_iou: 0.7
+  seed: 42
+observation:
+  source: Edinburgh Pig
+  capture_times: times.txt
+  tracking: ByteTrack
+  tracking_scope: 5-second-window
+  identity_across_windows: false
+evaluation:
+  space_iou: 0.5
+  time_iou: [0.1, 0.3, 0.5]
+  unknown_frame_policy: skip_frames_without_complete_visible_reference
+  validation_gate: failed
+  formal_transfer: not_run

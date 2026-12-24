@@ -1,0 +1,33 @@
+{
+  "names": {
+    "0": "Lying",
+    "1": "Sleeping",
+    "2": "Investigating",
+    "3": "Eating",
+    "4": "Walking",
+    "5": "Moutend"
+  },
+  "weights_sha256": "52ac9dc5312efcb62dc17beefaecd98b30f7f6d38130445a8196395308fdee66",
+  "tracker_sha256": "ecb4b539b3f9bbb05415c99e63a2f69b76d1b8f524b67a49b2914a77f1255567",
+  "source_sha256": "174877b864da05b5ec1418eb1ce4cd6de7d872cc5fb64bf6af287573875e2c16",
+  "numeric_device": "0",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "python": "3.10.20",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "ultralytics": "8.4.22",
+  "opencv": "4.11.0",
+  "operating_confidence": 0.25,
+  "ap_min_confidence": 0.001,
+  "iou": 0.7,
+  "imgsz": 640,
+  "seed": 42,
+  "capture_fps": 6,
+  "window_seconds": 5,
+  "upstream_repository": "MuhammmadUsmanz/Pig-Behavior-Recognition",
+  "revision": "4f2412465e490f771d1b3c86c8a93f68cd7f5e62",
+  "download_time": "2026-12-24T15:57:58.637337+08:00",
+  "weights_bytes": 6251690,
+  "license_status": "No upstream license file identified; weight permission unverified",
+  "training_overlap_status": "unverified; upstream does not identify the Roboflow dataset or list training clips"
+}
