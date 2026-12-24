@@ -1,6 +1,6 @@
 from common import *
 import cv2,os,time,yaml
-root=Path(os.getenv('EDINBURGH','D:/djq/download/annotated/annotated'))
+root=Path(os.environ['EDINBURGH']) if 'EDINBURGH' in os.environ else Path.cwd().parents[0]/'download/annotated/annotated'
 local=Path('local').resolve()
 out=Path(__file__).resolve().parent
 targets=['eat','standing','walk','lying']
