@@ -10,7 +10,7 @@ def init():
     net=YOLO(str(path))
     assert list(net.names.values())[:4]==targets
     tracker=ROOT/'cfg/trackers/bytetrack.yaml'
-    args=SimpleNamespace(**yaml.safe_load(tracker.read_text()))
+    args=SimpleNamespace(**yaml.safe_load(tracker.read_text(encoding='utf-8')))
     return net,args,dict(names=net.names,weight_sha=sha(path),tracker_sha=sha(tracker),source_sha=sha(Path(__file__)),device=torch.cuda.get_device_name())
 def run(split):
     net,args,meta=init()
