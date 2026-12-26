@@ -1,0 +1,5 @@
+q,events,raw,atomic,new,ideal,duration,no_classifier,offset,other_class_only,reachable
+eating,13,0,0,13,13,0,0,0,0,13
+lying,5,0,0,4,5,1,0,0,0,4
+standing,24,0,0,23,24,0,0,1,0,23
+walking,141,4,4,121,141,4,1,8,7,121

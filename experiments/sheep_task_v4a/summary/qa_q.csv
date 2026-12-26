@@ -1,0 +1,5 @@
+q,valid_events,unknown,positive,negative,flat,constant,peak
+eating,13,1,10,4,9,5,5
+lying,5,1,5,9,12,9,2
+standing,24,1,11,3,7,3,7
+walking,141,1,13,1,1,1,13

@@ -1,0 +1,10 @@
+private/
+__pycache__/
+frozen.json
+*.log
+*.pt
+*.mp4
+*.pkl
+*.jpg
+*.gz
+figures/timeline.png

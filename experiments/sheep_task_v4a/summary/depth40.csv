@@ -1,0 +1,7 @@
+mode,task,b,improved,groups,replays
+ideal,B,40,0,38,93
+ideal,C,40,0,32,75
+ideal,D,40,0.027777778,56,151
+observed,B,40,0,39,104
+observed,C,40,0,14,37
+observed,D,40,0.0069444444,56,154

@@ -1,0 +1,48 @@
+{
+  "base": "f59520be67ea01f34bcddfaddf28f71ad2995985",
+  "tree": "ef208cb3828d3a8548b67b308b7696fda95b2abe",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "percent": [
+    20,
+    10,
+    40
+  ],
+  "seconds": 600,
+  "bin": 120,
+  "window": 5,
+  "tasks": "ABCD",
+  "methods": [
+    "U",
+    "V3U",
+    "T",
+    "Uadd",
+    "Tadd",
+    "L",
+    "P"
+  ],
+  "common": "Uadd",
+  "init": "floor(K/2), minimum 5 capped K; balance bins random remainder, round-robin randomly permuted strata; insufficient bins unknown",
+  "Uadd": "continue stratification from initial counts with random ties",
+  "Tadd": "V3 marginal gain over unseen, earlier tie",
+  "L": "confidence+0.5 near .70 (+/-.10)+1 touches relevant edge; highest then earlier, else Tadd",
+  "P": "random within bin; fewest n then highest variance + inverse distance to leader scaled .01; earliest ties",
+  "retrieval": "V3 E5 accepted atoms; highest conf then earliest; extend right then left within contiguous support to 5s",
+  "fraction": 0.5,
+  "sensitivity": [
+    0.25,
+    0.75
+  ],
+  "unknown": "exclude full interval if broken or missing reviews; drop no-class windows from estimator; require 5 bins and both halves for trend",
+  "peak": 0.1,
+  "tie": 1e-8,
+  "stop": "after shared initial cost, AB first confidence >= .7/.8/.9/.95; lowest with >=.8 precision on V3 validation camera first hits, >=5 distinct base groups. C,D after >=2 classified windows per bin, 3 successive updates max bin change <=.02, D same peak set and trend; disable if no validation stops or mean C extra MAE>.02 or D harmful>0.20",
+  "bootstrap": 5000,
+  "diagnostics": "all initial actions per budget and seed. If no gain, first 4 chronological consecutive unobserved pairs. Jaccard and mean regret over tied optima",
+  "selection": "min validation loss, priority Uadd Tadd L P U T V3U; C refusal=1; D exact peak-set or flat; B positive only. Adjacent budgets must agree by strict majority of paired cameras; unsupported if <4 cameras",
+  "time": "cross-day complete same camera and clock hour morning 06-10 or evening 17-22",
+  "dev": true
+}

@@ -1,0 +1,7 @@
+cam,valid_events,unknown,positive,negative,flat,constant,peak
+D01,12,0,3,5,5,5,3
+D02,62,0,13,3,6,4,10
+D03,21,0,5,3,5,3,3
+D07,20,0,5,3,5,3,3
+D15,43,4,7,1,4,1,4
+D16,25,0,6,2,4,2,4
