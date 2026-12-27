@@ -1,0 +1,14 @@
+cam,cause,n,counts,prediction,frames,tracker,behavior,max_rows
+D01,classified,1,1,1,125,125,5,125
+D01,no_sequence,1,1,1,125,121,0,28
+D01,no_tracker_input,1,1,1,124,0,0,0
+D01,too_few_track_rows,1,1,1,125,5,0,1
+D01,unresolved_roi_or_track,1,1,1,125,125,0,0
+D02,classified,1,1,1,125,125,25,125
+D03,classified,1,1,1,125,125,25,125
+D03,no_sequence,1,1,1,124,15,0,13
+D03,no_tracker_input,1,1,1,124,0,0,0
+D07,classified,1,1,1,125,125,39,125
+D07,unresolved_roi_or_track,1,1,1,125,102,0,0
+D15,classified,1,1,1,125,125,17,125
+D16,classified,1,1,1,125,125,44,125

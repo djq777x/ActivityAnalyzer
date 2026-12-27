@@ -1,0 +1,44 @@
+{
+  "branch": "experiments/sheep-v4a-real",
+  "base": "b760919a3e6c38f3f21d45e1bbc6a147e04ee4a2",
+  "base_tree": "109e9f183fe43186e2d9c0a2fba43dc5c8ffadd8",
+  "budgets": [
+    20,
+    10,
+    40
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "priority": [
+    "Uadd",
+    "L",
+    "P",
+    "Tadd"
+  ],
+  "joint": [
+    "RandomPool",
+    "Lfirst",
+    "LLM"
+  ],
+  "pool_budget": 20,
+  "shuffle_seed_offset": 30100,
+  "pick_seed_offset": 40200,
+  "stop": [
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "min_groups": 5,
+  "precision": 0.8,
+  "calibration": "V4A validation camera, first trigger starting at end of initial sample; no passing threshold = full",
+  "bootstrap": 5000,
+  "model": "local existing general instruct only; prefer qwen",
+  "temperature": 0,
+  "retries": 1,
+  "online": "first D01 Walking seed 42 budget 10 Uadd/L/Tadd; fresh GPU calls per method, one timed index shared where needed",
+  "audit": "seed42 first random window per camera and output status, plus D01/D03 per failure category"
+}

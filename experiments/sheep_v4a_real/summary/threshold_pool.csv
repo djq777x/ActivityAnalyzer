@@ -1,0 +1,13 @@
+cam,val,m,threshold
+D01,D02,Lfirst,0.9
+D01,D02,RandomPool,0.95
+D02,D03,Lfirst,0.7
+D02,D03,RandomPool,0.7
+D03,D07,Lfirst,
+D03,D07,RandomPool,
+D07,D15,Lfirst,
+D07,D15,RandomPool,
+D15,D16,Lfirst,
+D15,D16,RandomPool,
+D16,D01,Lfirst,
+D16,D01,RandomPool,

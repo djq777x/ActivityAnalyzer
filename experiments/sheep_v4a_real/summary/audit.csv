@@ -1,0 +1,7 @@
+cam,classified,invalid_decode_gap,no_sequence,no_tracker_input,too_few_track_rows,unresolved_roi_or_track
+D01,69,0,12,108,6,45
+D02,480,0,0,0,0,0
+D03,200,0,1,39,0,0
+D07,229,0,3,0,1,7
+D15,358,2,0,0,0,0
+D16,240,0,0,0,0,0

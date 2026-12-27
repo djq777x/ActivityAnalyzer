@@ -1,0 +1,8 @@
+private/
+*.log
+*.gz
+*.pt
+*.jpg
+*.npz
+*.pkl
+__pycache__/
