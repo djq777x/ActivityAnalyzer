@@ -1,0 +1,7 @@
+video,stage,why,windows,max_det,eligible,inputs
+V01,B,below_new_track,6,0.568735838,0,36
+V01,C,under6_after_sampling,6,0.887637913,45,79
+V02,B,below_new_track,36,0.596993685,0,4559
+V02,B,threshold_reached_no_valid_rows,3,0.798795998,5,449
+V02,D,duration_under1.8,6,0.883692384,122,1154
+V02,D,under6_after_sampling,6,0.850839794,131,1306

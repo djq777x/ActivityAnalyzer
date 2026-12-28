@@ -1,0 +1,11 @@
+{
+ "scenes": 75,
+ "local_clips": 40,
+ "playable_h264": 115,
+ "pictures": 120,
+ "decoded_frames": 9750,
+ "workbook_records": 75,
+ "blank_review_fields": 225,
+ "review_options": 10,
+ "priority": 10
+}

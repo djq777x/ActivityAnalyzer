@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羊只行为识别异常检查</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f7;color:#183248;margin:0;font:15px/1.65 "Microsoft YaHei",sans-serif}header{background:#112b3b;color:white;padding:15px 3vw;display:flex;align-items:center;gap:24px}h1{font-size:21px;margin:0}header span{color:#92e5d5}main{max-width:1740px;margin:auto;display:grid;grid-template-columns:314px 1fr;gap:22px;padding:18px}aside,article{background:white;padding:16px;border-radius:10px;min-width:0}select,button{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #d2dee2;border-radius:6px;padding:7px}select{max-width:100%}button:hover,button.on{background:#d6f3ec;color:#035e54}nav{max-height:67vh;overflow:auto;margin-top:10px}nav button{width:100%;text-align:left;border-width:0 0 1px;border-radius:0}small{display:block;color:#527086}video,img{width:100%;display:block;border-radius:6px}video{background:#101e29;max-height:66vh}h2{font-size:19px;margin:0 0 8px}a{color:#076f76}p{margin:10px 0}#focus{background:#edf6f6;border-left:4px solid #0c8678;padding:8px 14px;margin:12px 0}#extra video{max-height:430px}#info{color:#456274}#k{width:100%;margin:9px 0}summary{cursor:pointer}#keys{margin:8px 0}button:focus-visible{outline:2px solid #057981}@media(max-width:900px){main{display:block}nav{max-height:23vh}header span{display:none}}
+</style>
+<header><h1>羊只行为识别异常检查</h1><span>Sheep15　/　仅供本地复核</span></header>
+<main><aside><select aria-label="机位" id="cam"><option value="">全部机位</option></select> <select aria-label="行为" id="q"><option value="">焦点时刻全部行为</option></select><select aria-label="异常" id="k"><option value="">全部异常与对照</option></select>
+<div><button id="clear">重置</button> <button id="priority">优先 10 段</button>　<b id="cnt"></b></div><nav id="list"></nav></aside>
+<article><h2 id="title"></h2><div id="info"></div><div id="focus"></div>
+<video id="player" controls playsinline preload="metadata"></video>
+<div id="keys"><button id="seek">跳至焦点前 1 秒</button> <button id="next">下一段 ↓</button>　<span id="links"></span></div>
+<div id="extra"></div>
+<details open><summary>怎样看这些画面</summary>
+<p>青线为 ROI，灰细框和 d 表示检测与置信度。带 # 的框为局部轨迹，白色外框标出所选目标。绿为采食，黄为站立，蓝为行走，紫为卧躺，灰色表示没有可用分类。红字只提示差异或缺失。画面原有水印不参与文件机位映射。</p>
+<p>人工标注仅描述场景。右栏列出当前生效的时序预测及其原片秒数，左闭右开。框上标最高分，场景取活动片段并集。ID 每 5 秒重置。10 帧/秒仅用于预览。无输出不能证明无行为。对照只指选定时刻或指定目标的对应关系。</p>
+<p>Excel 的开始、结束为整段范围，行为列为焦点时刻，置信度为焦点片段分值。请在复核表 M 至 O 列填写判断。<a href="intervals.csv">下载本地片段明细</a></p></details></article></main>
+<script>
+const data=RECORD_DATA,$=id=>document.getElementById(id)
+const priority=['D01-02','D01-05','D01-06','D01-11','D01-16','D16-26','D16-34','D16-27','D16-46','D16-47']
+for(const [id,opts] of [['cam',data.map(x=>x.cam)],['q',['采食','站立','行走','卧躺','无输出']],['k',data.map(x=>x.reason)]]){
+ for(const s of new Set(opts))$(id).add(new Option(s,s))
+ $(id).onchange=()=>filter()
+}
+let cur,items
+function pick(x){
+ cur=x
+ for(const b of $('list').children)b.className=b.dataset.n==x.code?'on':''
+ location.hash=x.code
+ $('title').textContent=x.code+'　'+x.reason
+ $('info').textContent=x.v+'.mp4　'+x.start+'–'+x.end+' 秒　｜　焦点窗口 w'+x.i+'　跟踪更新 '+x.updates+' 次，轨迹 '+x.tracks+' 条，分类片段 '+x.pieces+' 条'
+ $('focus').innerHTML='<b>焦点 '+x.at.toFixed(3)+' 秒</b>　人工标注　'+x.gt+'　｜　模型预测　'+x.pred+'<br>'+(x.c==null?'NO BEHAVIOR OUTPUT　'+x.track:'所选片段　'+x.focus+' '+x.c.toFixed(3)+'　'+x.track+'　['+x.a.toFixed(3)+', '+x.b.toFixed(3)+') 秒')
+ $('player').poster=x.pic;$('player').src=x.file
+ $('links').innerHTML='<a href="'+x.file+'">'+x.file+'</a>　<a href="'+x.pic+'">'+x.pic+'</a>'
+ $('extra').innerHTML=x.panel?'<h3>全图与遮罩输入对照</h3><p>左中为独立全画面检测。原流程先裁剪和遮罩再检测，两个输入尺度不同。</p><a href="'+x.panel+'"><img src="'+x.panel+'">'+x.panel+'</a>':x.crop?'<h3>局部轨迹　'+x.i*5+'–'+(x.i*5+5)+' 秒</h3><video controls preload="metadata" src="'+x.crop+'" poster="'+x.crop.replace('.mp4','.jpg')+'"></video><a href="'+x.crop+'">'+x.crop+'</a>　<a href="'+x.crop.replace('.mp4','.jpg')+'">局部截图</a>':''
+}
+function filter(first='',top=false){
+ let q=$('q').value
+ items=top?priority.map(n=>data.find(x=>x.code==n)):data.filter(x=>(!$('cam').value||x.cam==$('cam').value)&&(!q||x.tags.includes(q)||q=='无输出'&&!x.q)&&(!$('k').value||x.reason==$('k').value))
+ $('cnt').textContent=items.length+' 段';$('list').replaceChildren();document.querySelector('article').hidden=!items.length
+ $('player').pause();$('extra').replaceChildren()
+ for(let x of items){let b=document.createElement('button');b.dataset.n=x.code;b.innerHTML='<b>'+x.code+'</b>　'+x.reason+'<small>'+x.start+'–'+x.end+' 秒　'+x.focus+'</small>';b.onclick=()=>pick(x);$('list').append(b)}
+ if(items.length)pick(items.find(x=>x.code==first)||items[0])
+}
+$('clear').onclick=$('priority').onclick=e=>{for(let id of ['cam','q','k'])$(id).value='';filter('',e.target.id=='priority')}
+$('seek').onclick=()=>{$('player').currentTime=Math.max(0,cur.at-cur.start-1);$('player').play()}
+$('next').onclick=()=>{pick(items[(items.indexOf(cur)+1)%items.length]);document.querySelector('button.on').scrollIntoView({block:'nearest'})}
+filter(location.hash.slice(1)||'D01-02')
+</script></html>

@@ -1,0 +1,15 @@
+private/
+outputs/
+node_modules/
+__pycache__/
+*.log
+*.pt
+*.mp4
+*.jpg
+*.xlsx
+*.gz
+*.npy
+*.pkl
+*.zip
+*.html
+.env*

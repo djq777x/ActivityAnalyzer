@@ -1,0 +1,6 @@
+video,eligible,initialized,pending_seen,removed,activated,end_pending,windows
+V01,0,0,0,0,0,0,6
+V02,0,0,0,0,0,0,36
+V02,1,1,1,0,0,1,1
+V02,1,1,1,1,0,0,1
+V02,3,3,3,3,0,0,1

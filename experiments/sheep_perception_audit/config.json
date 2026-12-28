@@ -1,0 +1,49 @@
+{
+ "base_commit": "1934a7af07df74a058b732efeaeae9e7aefe1ab3",
+ "seed": 42,
+ "classes": [
+  "eating",
+  "standing",
+  "walking",
+  "lying"
+ ],
+ "range_s": [
+  0,
+  600
+ ],
+ "exclude": {
+  "V13": [
+   450,
+   460
+  ]
+ },
+ "units": [
+  1,
+  5
+ ],
+ "confidence": [
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9
+ ],
+ "duration": [
+  1,
+  2,
+  3,
+  5
+ ],
+ "short_s": 2,
+ "join": "successive overlapping or touching same-label segments, same window and ID",
+ "primary": "V4A atoms before E5, first frame anchored at window left, strictly positive overlap",
+ "unknown": "FN for positive, separate unknown negative",
+ "display_fps": 10,
+ "detector": {
+  "size": 640,
+  "conf": 0.3,
+  "iou": 0.5
+ },
+ "roi": "crop and mask before inference",
+ "verification": "no training / no threshold selection"
+}
